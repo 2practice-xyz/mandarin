@@ -19,7 +19,7 @@
   <script async src="https://cdn.ampproject.org/v0.js"></script>
   <script async custom-element="amp-sidebar" src="https://cdn.ampproject.org/v0/amp-sidebar-0.1.js"></script>
   
-  <script async custom-element="amp-bind" src="https://cdn.ampproject.org/v0/amp-bind-0.1.js"></script>
+<script async custom-element="amp-bind" src="https://cdn.ampproject.org/v0/amp-bind-0.1.js"></script>
 
   <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
   <style amp-custom>:root {
@@ -1491,10 +1491,11 @@ tr:last-child td {
   <div class="container">
     <div class="hero-grid">
       <div>
-        <span class="hero-eyebrow">⚡ Tải siêu tốc · Chuẩn 100% Google AMP</span>
         <h1 class="hero-title">Tự học tiếng phổ thông <span class="zh-hero">中文</span> dễ dàng mỗi ngày</h1>
         <p class="hero-desc">
-          Lộ trình tiếng Trung (Mandarin) thiết kế riêng cho người Việt: giải thích rõ <strong>Pinyin</strong>, <strong>âm Hán-Việt</strong>, <strong>4 thanh điệu</strong> và flashcard tương tác mượt mà ngay trên điện thoại.
+          Lộ trình tiếng Trung (Mandarin) thiết kế riêng cho người Việt: giải thích rõ <strong>Pinyin</strong>,
+          <strong>âm Hán-Việt</strong>, <strong>4 thanh điệu</strong> và flashcard tương tác mượt mà ngay trên điện
+          thoại.
         </p>
         <div class="btn-row">
           <a class="btn btn-primary" href="/hsk-1/bai-01-chao-hoi">Bắt đầu Bài 1 →</a>
@@ -1521,18 +1522,25 @@ tr:last-child td {
           <span>Thẻ từ hôm nay</span>
           <span [text]="(daily.idx + 1) + ' / ' + daily.total">1 / 6</span>
         </div>
-        <button type="button" class="flashcard-btn" on="tap:AMP.setState({daily: {flipped: !daily.flipped}})" aria-label="Chạm để lật thẻ từ vựng">
+        <button type="button" class="flashcard-btn" on="tap:AMP.setState({daily: {flipped: !daily.flipped}})"
+          aria-label="Chạm để lật thẻ từ vựng">
           <span class="fc-hanzi" [text]="daily.cards[daily.idx].hanzi">你好</span>
           <span class="fc-pinyin" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].pinyin">nǐ hǎo</span>
           <span class="hanviet" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].hanviet">NHĨ HẢO</span>
-          <span class="fc-meaning" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].meaning">Xin chào</span>
-          <span class="fc-example" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].example">你好！很高兴认识你。 (Xin chào! Rất vui được quen bạn.)</span>
+          <span class="fc-meaning" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].meaning">Xin
+            chào</span>
+          <span class="fc-example" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].example">你好！很高兴认识你。
+            (Xin chào! Rất vui được quen bạn.)</span>
           <span class="fc-hint" [hidden]="daily.flipped">Chạm vào thẻ để xem Pinyin &amp; nghĩa</span>
         </button>
         <div class="fc-controls">
-          <button type="button" class="fc-ctrl" on="tap:AMP.setState({daily: {idx: (daily.idx + daily.total - 1) % daily.total, flipped: false}})">← Trước</button>
-          <button type="button" class="fc-ctrl fc-ctrl-main" on="tap:AMP.setState({daily: {flipped: !daily.flipped}})" [text]="daily.flipped ? 'Ẩn đáp án' : 'Xem nghĩa'">Xem nghĩa</button>
-          <button type="button" class="fc-ctrl" on="tap:AMP.setState({daily: {idx: (daily.idx + 1) % daily.total, flipped: false}})">Tiếp →</button>
+          <button type="button" class="fc-ctrl"
+            on="tap:AMP.setState({daily: {idx: (daily.idx + daily.total - 1) % daily.total, flipped: false}})">←
+            Trước</button>
+          <button type="button" class="fc-ctrl fc-ctrl-main" on="tap:AMP.setState({daily: {flipped: !daily.flipped}})"
+            [text]="daily.flipped ? 'Ẩn đáp án' : 'Xem nghĩa'">Xem nghĩa</button>
+          <button type="button" class="fc-ctrl"
+            on="tap:AMP.setState({daily: {idx: (daily.idx + 1) % daily.total, flipped: false}})">Tiếp →</button>
         </div>
       </div>
     </div>
@@ -1551,7 +1559,8 @@ tr:last-child td {
         <div class="track-body">
           <span class="badge badge-accent">Bước 1 · Nền tảng</span>
           <h3 class="track-title">Phát âm &amp; Pinyin chuẩn</h3>
-          <p class="track-desc">Nắm vững 4 thanh điệu, thanh nhẹ, quy tắc biến điệu và bảng thanh mẫu — vận mẫu dễ hiểu.</p>
+          <p class="track-desc">Nắm vững 4 thanh điệu, thanh nhẹ, quy tắc biến điệu và bảng thanh mẫu — vận mẫu dễ hiểu.
+          </p>
         </div>
       </a>
       <a class="track-card" href="/hsk-1">
@@ -1589,35 +1598,45 @@ tr:last-child td {
       <a class="block-link" href="/phat-am/thanh-dieu">Học chi tiết →</a>
     </div>
     <div class="tone-card">
-      <svg width="100%" height="146" viewBox="0 0 600 150" role="img" aria-label="Biểu đồ cao độ 4 thanh điệu tiếng Trung: Thanh 1 ngang cao 5-5, Thanh 2 đi lên 3-5, Thanh 3 lượn 2-1-4, Thanh 4 đi xuống 5-1">
-        <rect x="0" y="0" width="600" height="150" rx="12" fill="#FAF7F2"/>
-        <line x1="28" y1="26" x2="572" y2="26" stroke="#E0D6C6" stroke-dasharray="4 4"/>
-        <line x1="28" y1="54" x2="572" y2="54" stroke="#E0D6C6" stroke-dasharray="4 4"/>
-        <line x1="28" y1="82" x2="572" y2="82" stroke="#E0D6C6" stroke-dasharray="4 4"/>
-        <line x1="28" y1="110" x2="572" y2="110" stroke="#E0D6C6" stroke-dasharray="4 4"/>
-        <line x1="28" y1="132" x2="572" y2="132" stroke="#E0D6C6" stroke-dasharray="4 4"/>
+      <svg width="100%" height="146" viewBox="0 0 600 150" role="img"
+        aria-label="Biểu đồ cao độ 4 thanh điệu tiếng Trung: Thanh 1 ngang cao 5-5, Thanh 2 đi lên 3-5, Thanh 3 lượn 2-1-4, Thanh 4 đi xuống 5-1">
+        <rect x="0" y="0" width="600" height="150" rx="12" fill="#FAF7F2" />
+        <line x1="28" y1="26" x2="572" y2="26" stroke="#E0D6C6" stroke-dasharray="4 4" />
+        <line x1="28" y1="54" x2="572" y2="54" stroke="#E0D6C6" stroke-dasharray="4 4" />
+        <line x1="28" y1="82" x2="572" y2="82" stroke="#E0D6C6" stroke-dasharray="4 4" />
+        <line x1="28" y1="110" x2="572" y2="110" stroke="#E0D6C6" stroke-dasharray="4 4" />
+        <line x1="28" y1="132" x2="572" y2="132" stroke="#E0D6C6" stroke-dasharray="4 4" />
         <text x="12" y="30" font-size="11" fill="#7A7164" font-family="sans-serif">5</text>
         <text x="12" y="86" font-size="11" fill="#7A7164" font-family="sans-serif">3</text>
         <text x="12" y="135" font-size="11" fill="#7A7164" font-family="sans-serif">1</text>
 
-        <line x1="48" y1="28" x2="148" y2="28" stroke="#B83B2E" stroke-width="5" stroke-linecap="round"/>
-        <text x="98" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#B83B2E" font-family="sans-serif">Thanh 1 (mā)</text>
+        <line x1="48" y1="28" x2="148" y2="28" stroke="#B83B2E" stroke-width="5" stroke-linecap="round" />
+        <text x="98" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#B83B2E"
+          font-family="sans-serif">Thanh 1 (mā)</text>
 
-        <line x1="186" y1="82" x2="286" y2="28" stroke="#1F6E65" stroke-width="5" stroke-linecap="round"/>
-        <text x="236" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6E65" font-family="sans-serif">Thanh 2 (má)</text>
+        <line x1="186" y1="82" x2="286" y2="28" stroke="#1F6E65" stroke-width="5" stroke-linecap="round" />
+        <text x="236" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6E65"
+          font-family="sans-serif">Thanh 2 (má)</text>
 
-        <path d="M324 104 Q370 138 424 54" fill="none" stroke="#2B5B84" stroke-width="5" stroke-linecap="round"/>
-        <text x="374" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#2B5B84" font-family="sans-serif">Thanh 3 (mǎ)</text>
+        <path d="M324 104 Q370 138 424 54" fill="none" stroke="#2B5B84" stroke-width="5" stroke-linecap="round" />
+        <text x="374" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#2B5B84"
+          font-family="sans-serif">Thanh 3 (mǎ)</text>
 
-        <line x1="462" y1="28" x2="556" y2="130" stroke="#7A3E65" stroke-width="5" stroke-linecap="round"/>
-        <text x="509" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#7A3E65" font-family="sans-serif">Thanh 4 (mà)</text>
+        <line x1="462" y1="28" x2="556" y2="130" stroke="#7A3E65" stroke-width="5" stroke-linecap="round" />
+        <text x="509" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#7A3E65"
+          font-family="sans-serif">Thanh 4 (mà)</text>
       </svg>
       <div class="tone-legend">
-        <div class="tone-item"><span class="tone-dot dot-t1"></span><span><strong>Thanh 1</strong> — 5→5 · 妈 (mẹ)</span></div>
-        <div class="tone-item"><span class="tone-dot dot-t2"></span><span><strong>Thanh 2</strong> — 3→5 · 麻 (cây gai)</span></div>
-        <div class="tone-item"><span class="tone-dot dot-t3"></span><span><strong>Thanh 3</strong> — 2→1→4 · 马 (ngựa)</span></div>
-        <div class="tone-item"><span class="tone-dot dot-t4"></span><span><strong>Thanh 4</strong> — 5→1 · 骂 (mắng)</span></div>
-        <div class="tone-item"><span class="tone-dot dot-t0"></span><span><strong>Thanh nhẹ</strong> — nhẹ, ngắn · 吗 (hả?)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t1"></span><span><strong>Thanh 1</strong> — 5→5 · 妈 (mẹ)</span>
+        </div>
+        <div class="tone-item"><span class="tone-dot dot-t2"></span><span><strong>Thanh 2</strong> — 3→5 · 麻 (cây
+            gai)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t3"></span><span><strong>Thanh 3</strong> — 2→1→4 · 马
+            (ngựa)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t4"></span><span><strong>Thanh 4</strong> — 5→1 · 骂
+            (mắng)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t0"></span><span><strong>Thanh nhẹ</strong> — nhẹ, ngắn · 吗
+            (hả?)</span></div>
         <div class="tone-item"><a href="/ngu-phap"><strong>Ngữ pháp →</strong></a></div>
       </div>
     </div>
@@ -1633,58 +1652,54 @@ tr:last-child td {
     </div>
     <div class="grid-2">
       
-        
-        <a class="lesson-card" href="/hsk-1/bai-01-chao-hoi/">
-          <div class="lesson-meta">
-            <span class="badge badge-accent">Bài 01</span>
-            <span>12 phút</span>
-            <span>· 8 từ</span>
-          </div>
-          <h3 class="lesson-card-title">Bài 1: Chào hỏi &amp; Phép lịch sự cơ bản</h3>
-          <p class="lesson-card-desc">Học cách chào hỏi tự nhiên, nói cảm ơn, xin lỗi và tạm biệt trong tiếng phổ thông chỉ trong 15 phút.</p>
+       <a class="lesson-card" href="/hsk-1/bai-01-chao-hoi/">
+        <div class="lesson-meta">
+          <span class="badge badge-accent">Bài 01</span>
+          <span>12 phút</span>
+          <span>· 8 từ</span>
+        </div>
+        <h3 class="lesson-card-title">Bài 1: Chào hỏi &amp; Phép lịch sự cơ bản</h3>
+        <p class="lesson-card-desc">Học cách chào hỏi tự nhiên, nói cảm ơn, xin lỗi và tạm biệt trong tiếng phổ thông chỉ trong 15 phút.</p>
         </a>
         
-      
         
-        <a class="lesson-card" href="/hsk-1/bai-02-gioi-thieu-ban-than/">
-          <div class="lesson-meta">
-            <span class="badge badge-accent">Bài 02</span>
-            <span>14 phút</span>
-            <span>· 8 từ</span>
-          </div>
-          <h3 class="lesson-card-title">Bài 2: Giới thiệu bản thân &amp; Quốc tịch</h3>
-          <p class="lesson-card-desc">Tự tin giới thiệu tên, quốc tịch (người Việt Nam), nghề nghiệp với động từ 是 (shì) và câu hỏi 吗 (ma).</p>
+       <a class="lesson-card" href="/hsk-1/bai-02-gioi-thieu-ban-than/">
+        <div class="lesson-meta">
+          <span class="badge badge-accent">Bài 02</span>
+          <span>14 phút</span>
+          <span>· 8 từ</span>
+        </div>
+        <h3 class="lesson-card-title">Bài 2: Giới thiệu bản thân &amp; Quốc tịch</h3>
+        <p class="lesson-card-desc">Tự tin giới thiệu tên, quốc tịch (người Việt Nam), nghề nghiệp với động từ 是 (shì) và câu hỏi 吗 (ma).</p>
         </a>
         
-      
         
-        <a class="lesson-card" href="/hsk-1/bai-03-so-dem-va-tien-te/">
-          <div class="lesson-meta">
-            <span class="badge badge-accent">Bài 03</span>
-            <span>15 phút</span>
-            <span>· 8 từ</span>
-          </div>
-          <h3 class="lesson-card-title">Bài 3: Số đếm, Tuổi tác &amp; Hỏi giá tiền</h3>
-          <p class="lesson-card-desc">Đếm nhanh từ 0 đến 100, nói tuổi tác tự nhiên và hỏi giá &#39;Bao nhiêu tiền?&#39; khi đi mua sắm.</p>
+       <a class="lesson-card" href="/hsk-1/bai-03-so-dem-va-tien-te/">
+        <div class="lesson-meta">
+          <span class="badge badge-accent">Bài 03</span>
+          <span>15 phút</span>
+          <span>· 8 từ</span>
+        </div>
+        <h3 class="lesson-card-title">Bài 3: Số đếm, Tuổi tác &amp; Hỏi giá tiền</h3>
+        <p class="lesson-card-desc">Đếm nhanh từ 0 đến 100, nói tuổi tác tự nhiên và hỏi giá &#39;Bao nhiêu tiền?&#39; khi đi mua sắm.</p>
         </a>
         
-      
         
-        <a class="lesson-card" href="/hsk-1/bai-04-thoi-gian-va-lich/">
-          <div class="lesson-meta">
-            <span class="badge badge-accent">Bài 04</span>
-            <span>14 phút</span>
-            <span>· 8 từ</span>
-          </div>
-          <h3 class="lesson-card-title">Bài 4: Thời gian, Ngày tháng &amp; Thứ trong tuần</h3>
-          <p class="lesson-card-desc">Hỏi &#39;Mấy giờ rồi?&#39;, nói ngày tháng năm chuẩn trật tự tiếng Trung (lớn trước — nhỏ sau) và lịch hẹn trong tuần.</p>
+       <a class="lesson-card" href="/hsk-1/bai-04-thoi-gian-va-lich/">
+        <div class="lesson-meta">
+          <span class="badge badge-accent">Bài 04</span>
+          <span>14 phút</span>
+          <span>· 8 từ</span>
+        </div>
+        <h3 class="lesson-card-title">Bài 4: Thời gian, Ngày tháng &amp; Thứ trong tuần</h3>
+        <p class="lesson-card-desc">Hỏi &#39;Mấy giờ rồi?&#39;, nói ngày tháng năm chuẩn trật tự tiếng Trung (lớn trước — nhỏ sau) và lịch hẹn trong tuần.</p>
         </a>
         
-      
         
       
         
       
+        
     </div>
   </div>
 </section>
