@@ -1,6 +1,7 @@
 # Cấu hình chính cho website Tự Học Tiếng Trung (Zola + 100% Google AMP)
 # Đổi base_url thành domain thật của bạn trên Netlify hoặc Cloudflare Pages trước khi publish.
-base_url = "https://han-ngu-amp.pages.dev"
+# base_url = "https://han-ngu-amp.pages.dev"
+base_url = "/"
 title = "你好 Hán Ngữ"
 description = "Website tự học tiếng phổ thông (Chinese - Mandarin) dành cho người Việt: siêu tốc, tối ưu di động, chuẩn 100% Google AMP."
 default_language = "vi"

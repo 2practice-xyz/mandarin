@@ -1,8 +1,11 @@
-# **Bài học tiếng Trung hôm nay – 03/12/2026**
++++
+title = "Bài học tiếng Trung – 03/12/2026"
+description = "Hỏi người khác có rảnh không và rủ đi uống trà."
+weight = 5
+date = 2026-12-03
++++
 
-Bài học 01
-
-Sơ cấp
+Sơ cấp - Bài học 01
 
 7–8 phút
 
@@ -155,17 +158,5 @@ Kiểm tra đáp án
 | Ngày mai   | Nhớ lại 吗、呢、吧                          |
 | Sau 3 ngày | Đặt câu với 有空、一起                      |
 | Sau 7 ngày | Tự nói lại hội thoại không nhìn pinyin |
-
-## **Lưu trữ bài học Markdown**
-
-**mandarin-lesson-2026-12-03.md**
-
-Markdown · UTF-8 · 5.5 KB
-
-Đã tạo
-
-&#x20;Tải bài học Markdown
-
-Tệp sử dụng Markdown thuần, có thể đưa vào quy trình xuất bản blog trên GitHub Pages, Hugo, Jekyll, Astro hoặc các static site generator khác.
 
 **Nguyên tắc cho các bài tiếp theo:** tiếp tục ôn từ cũ theo khoảng cách thời gian, chỉ tăng độ khó khi có câu trả lời hoặc bài thực hành chứng minh bạn đã nắm được kiến thức. Các bài học mới sẽ được lưu thành từng tệp Markdown riêng để thuận tiện xây dựng kho nội dung blog.

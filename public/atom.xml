@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="vi">
+    <title>你好 Hán Ngữ</title>
+    <subtitle>Website tự học tiếng phổ thông (Chinese - Mandarin) dành cho người Việt: siêu tốc, tối ưu di động, chuẩn 100% Google AMP.</subtitle>
+    <link rel="self" type="application/atom+xml" href="/atom.xml"/>
+    <link rel="alternate" type="text/html" href="/"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-12-27T00:00:00+00:00</updated>
+    <id>/atom.xml</id>
+    <entry xml:lang="vi">
+        <title>Phương pháp tự học tiếng Trung 15 phút mỗi ngày</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/gioi-thieu/"/>
+        <id>/gioi-thieu/</id>
+        
+        <content type="html" xml:base="/gioi-thieu/">&lt;h2 id=&quot;loi-the-dac-biet-cua-nguoi-viet-khi-hoc-tieng-trung&quot;&gt;Lợi thế đặc biệt của người Việt khi học tiếng Trung&lt;/h2&gt;
+&lt;p&gt;Hơn &lt;strong&gt;60% từ vựng tiếng Việt&lt;/strong&gt; có nguồn gốc hoặc liên hệ gần gũi với âm &lt;strong&gt;Hán-Việt&lt;/strong&gt;. Nhờ vậy, khi nắm đúng quy luật phát âm, người Việt có thể nhớ từ vựng và cấu trúc câu tiếng phổ thông (普通话 — &lt;em&gt;pǔtōnghuà&lt;/em&gt;) nhanh hơn rất nhiều so với người học từ ngôn ngữ châu Âu.&lt;/p&gt;
+&lt;p&gt;Ví dụ:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;准备&lt;/strong&gt; (&lt;em&gt;zhǔnběi&lt;/em&gt;) — &lt;strong&gt;CHUẨN BỊ&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;电话&lt;/strong&gt; (&lt;em&gt;diànhuà&lt;/em&gt;) — &lt;strong&gt;ĐIỆN THOẠI&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;学校&lt;/strong&gt; (&lt;em&gt;xuéxiào&lt;/em&gt;) — &lt;strong&gt;HỌC HIỆU&lt;/strong&gt; (trường học)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;注意&lt;/strong&gt; (&lt;em&gt;zhùyì&lt;/em&gt;) — &lt;strong&gt;CHÚ Ý&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;lich-tu-hoc-15-phut-moi-ngay&quot;&gt;Lịch tự học 15 phút mỗi ngày&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Phút 1–4 — Ôn Flashcard:&lt;/strong&gt; Mở bài hôm trước, tự đọc chữ Hán trước khi chạm để lật xem Pinyin và nghĩa.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Phút 5–9 — Đọc hội thoại:&lt;/strong&gt; Luyện đọc to ít nhất 3 lần. Lần 1 bật cả Pinyin và nghĩa; lần 2 tắt nghĩa; lần 3 tắt cả Pinyin.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Phút 10–13 — Từ vựng &amp;amp; Chữ Hán:&lt;/strong&gt; Chú ý âm Hán-Việt và quan sát cấu trúc bộ thủ trong ô điền tự cách (田字格).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Phút 14–15 — Kiểm tra nhanh:&lt;/strong&gt; Hoàn thành mini quiz cuối bài để chốt lại kiến thức vừa học.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Mẹo nhỏ:&lt;/strong&gt; Khi luyện nói tiếng phổ thông, &lt;strong&gt;thanh điệu đúng&lt;/strong&gt; còn quan trọng hơn tốc độ nói. Hãy đọc chậm, tròn rõ thanh 1 và thanh 4 ngay từ ngày đầu!&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Gọi món tại quán ăn Trung Hoa</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hoi-thoai/goi-mon-quan-an/"/>
+        <id>/hoi-thoai/goi-mon-quan-an/</id>
+        
+        <content type="html" xml:base="/hoi-thoai/goi-mon-quan-an/">&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Mẹo gọi món:&lt;/strong&gt; Bạn có thể thay &lt;code&gt;不要辣&lt;/code&gt; bằng &lt;code&gt;少辣&lt;/code&gt; (&lt;em&gt;shǎo là&lt;/em&gt; — ít cay) hoặc &lt;code&gt;不要香菜&lt;/code&gt; (&lt;em&gt;bú yào xiāngcài&lt;/em&gt; — không lấy rau mùi/ngò rí).&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Hỏi đường &amp; Đi taxi</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hoi-thoai/hoi-duong-va-taxi/"/>
+        <id>/hoi-thoai/hoi-duong-va-taxi/</id>
+        
+        <content type="html" xml:base="/hoi-thoai/hoi-duong-va-taxi/">&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Câu hỏi khẩn cấp:&lt;/strong&gt; &lt;code&gt;请问，洗手间在哪儿？&lt;/code&gt; (&lt;em&gt;Qǐngwèn, xǐshǒujiān zài nǎr?&lt;/em&gt;) — &lt;em&gt;Xin hỏi nhà vệ sinh ở đâu ạ?&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Làm quen với bạn mới</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hoi-thoai/lam-quen-lan-dau/"/>
+        <id>/hoi-thoai/lam-quen-lan-dau/</id>
+        
+        <content type="html" xml:base="/hoi-thoai/lam-quen-lan-dau/">&lt;p&gt;Hãy thử tắt &lt;strong&gt;Nghĩa Việt&lt;/strong&gt;, đọc lại toàn bộ 5 câu thoại, sau đó tắt luôn &lt;strong&gt;Pinyin&lt;/strong&gt; để luyện đọc mặt chữ Hán thật tự nhiên!&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bài 1: Chào hỏi &amp; Phép lịch sự cơ bản</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hsk-1/bai-01-chao-hoi/"/>
+        <id>/hsk-1/bai-01-chao-hoi/</id>
+        
+        <content type="html" xml:base="/hsk-1/bai-01-chao-hoi/">&lt;h2 id=&quot;diem-ngu-phap-ngan&quot;&gt;Điểm ngữ pháp ngắn&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cấu trúc kính ngữ:&lt;/strong&gt; &lt;code&gt;Người được chào + 您好！&lt;/code&gt; (ví dụ: &lt;code&gt;王老师，您好！&lt;/code&gt; — &lt;em&gt;Chào thầy/cô Vương ạ!&lt;/em&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cặp hỏi — đáp lịch sự bắt buộc thuộc lòng:&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;谢谢！&lt;/code&gt; ↔ &lt;code&gt;不客气！&lt;/code&gt; (Cảm ơn ↔ Không có gì)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;对不起！&lt;/code&gt; ↔ &lt;code&gt;没关系！&lt;/code&gt; (Xin lỗi ↔ Không sao đâu)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bài 2: Giới thiệu bản thân &amp; Quốc tịch</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hsk-1/bai-02-gioi-thieu-ban-than/"/>
+        <id>/hsk-1/bai-02-gioi-thieu-ban-than/</id>
+        
+        <content type="html" xml:base="/hsk-1/bai-02-gioi-thieu-ban-than/">&lt;h2 id=&quot;mau-cau-tu-gioi-thieu-3-dong&quot;&gt;Mẫu câu tự giới thiệu 3 dòng&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Chào &amp;amp; tên:&lt;/strong&gt; &lt;code&gt;你好！我叫 [Tên của bạn]。&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quốc tịch:&lt;/strong&gt; &lt;code&gt;我是越南人。&lt;/code&gt; &lt;em&gt;(Wǒ shì Yuènánrén.)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Kết câu thân thiện:&lt;/strong&gt; &lt;code&gt;很高兴认识你！&lt;/code&gt; &lt;em&gt;(Hěn gāoxìng rènshi nǐ!)&lt;/em&gt;&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bài 3: Số đếm, Tuổi tác &amp; Hỏi giá tiền</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hsk-1/bai-03-so-dem-va-tien-te/"/>
+        <id>/hsk-1/bai-03-so-dem-va-tien-te/</id>
+        
+        <content type="html" xml:base="/hsk-1/bai-03-so-dem-va-tien-te/">&lt;h2 id=&quot;bang-so-0-10-cuc-de-nho&quot;&gt;Bảng số 0–10 cực dễ nhớ&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th style=&quot;text-align: center&quot;&gt;Số&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Chữ Hán&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Pinyin&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Hán-Việt&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Số&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Chữ Hán&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Pinyin&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Hán-Việt&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;0&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;零&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;líng&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;LINH&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;6&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;六&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;liù&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;LỤC&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;1&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;一&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;yī&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;NHẤT&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;7&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;七&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;qī&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;THẤT&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;2&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;二&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;èr&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;NHỊ&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;8&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;八&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;bā&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;BÁT&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;3&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;三&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;sān&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;TAM&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;9&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;九&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;jiǔ&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;CỬU&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;4&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;四&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;sì&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;TỨ&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;10&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;十&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;shí&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;THẬP&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;5&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;五&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;wǔ&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;NGŨ&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;100&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;一百&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;yìbǎi&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;NHẤT BÁCH&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;Cách ghép từ 11 đến 99 hoàn toàn &lt;strong&gt;giống tiếng Việt&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;15&lt;/code&gt; = &lt;code&gt;十五&lt;/code&gt; (&lt;em&gt;shíwǔ&lt;/em&gt;) — mười lăm&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;24&lt;/code&gt; = &lt;code&gt;二十四&lt;/code&gt; (&lt;em&gt;èrshísì&lt;/em&gt;) — hai mươi tư&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;99&lt;/code&gt; = &lt;code&gt;九十九&lt;/code&gt; (&lt;em&gt;jiǔshíjiǔ&lt;/em&gt;) — chín mươi chín&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bài 4: Thời gian, Ngày tháng &amp; Thứ trong tuần</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hsk-1/bai-04-thoi-gian-va-lich/"/>
+        <id>/hsk-1/bai-04-thoi-gian-va-lich/</id>
+        
+        <content type="html" xml:base="/hsk-1/bai-04-thoi-gian-va-lich/">&lt;h2 id=&quot;trat-tu-vang-khi-noi-thoi-gian&quot;&gt;Trật tự vàng khi nói thời gian&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Năm (&lt;code&gt;年&lt;/code&gt;) → Tháng (&lt;code&gt;月&lt;/code&gt;) → Ngày (&lt;code&gt;号/日&lt;/code&gt;) → Buổi → Giờ (&lt;code&gt;点&lt;/code&gt;) → Phút (&lt;code&gt;分&lt;/code&gt;)&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ví dụ: &lt;code&gt;2026年12月27日 晚上八点半&lt;/code&gt; — &lt;em&gt;8 giờ rưỡi tối ngày 27 tháng 12 năm 2026&lt;/em&gt;.&lt;/p&gt;
+&lt;h2 id=&quot;luu-y-lech-1-so-giua-thu-tieng-viet-va-tieng-trung&quot;&gt;Lưu ý lệch 1 số giữa thứ tiếng Việt và tiếng Trung!&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;星期一&lt;/code&gt; = &lt;strong&gt;Thứ Hai&lt;/strong&gt; (chứ không phải Thứ Một)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;星期二&lt;/code&gt; = &lt;strong&gt;Thứ Ba&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;星期三&lt;/code&gt; = &lt;strong&gt;Thứ Tư&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;星期六&lt;/code&gt; = &lt;strong&gt;Thứ Bảy&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;星期天 / 星期日&lt;/code&gt; = &lt;strong&gt;Chủ Nhật&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bài 5: Ăn uống, Gọi món &amp; Sở thích</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hsk-1/bai-05-an-uong-va-mua-sam/"/>
+        <id>/hsk-1/bai-05-an-uong-va-mua-sam/</id>
+        
+        <content type="html" xml:base="/hsk-1/bai-05-an-uong-va-mua-sam/">&lt;h2 id=&quot;mau-cau-goi-mon-sieu-tien&quot;&gt;Mẫu câu gọi món siêu tiện&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;我想 + động từ&lt;/code&gt;: &lt;code&gt;我想喝咖啡。&lt;/code&gt; &lt;em&gt;(Tôi muốn uống cà phê.)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;我要 + lượng từ + món&lt;/code&gt;: &lt;code&gt;我要一杯水。&lt;/code&gt; &lt;em&gt;(Cho tôi một ly nước.)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Hỏi lựa chọn với &lt;strong&gt;还是&lt;/strong&gt; (&lt;em&gt;háishi&lt;/em&gt; — hay là): &lt;code&gt;茶还是咖啡？&lt;/code&gt; &lt;em&gt;(Trà hay cà phê?)&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Cấu trúc câu tiếng Trung cơ bản</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/ngu-phap/cau-truc-co-ban/"/>
+        <id>/ngu-phap/cau-truc-co-ban/</id>
+        
+        <content type="html" xml:base="/ngu-phap/cau-truc-co-ban/">&lt;h2 id=&quot;cong-thuc-vang-cho-moi-cau-tieng-trung&quot;&gt;Công thức vàng cho mọi câu tiếng Trung&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Chủ ngữ (ai) + Thời gian (khi nào) + Nơi chốn (ở đâu) + Động từ + Tân ngữ (làm gì)&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;So sánh nhanh với tiếng Việt:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Tiếng Việt: &lt;em&gt;Tôi &lt;strong&gt;uống cà phê&lt;/strong&gt; &lt;strong&gt;ở quán&lt;/strong&gt; &lt;strong&gt;hôm nay&lt;/strong&gt;.&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Tiếng Trung: &lt;code&gt;我&lt;/code&gt; (&lt;strong&gt;tôi&lt;/strong&gt;) + &lt;code&gt;今天&lt;/code&gt; (&lt;strong&gt;hôm nay&lt;/strong&gt;) + &lt;code&gt;在咖啡店&lt;/code&gt; (&lt;strong&gt;ở quán cà phê&lt;/strong&gt;) + &lt;code&gt;喝咖啡&lt;/code&gt; (&lt;strong&gt;uống cà phê&lt;/strong&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;phu-dinh-bu-bu-va-mei-mei&quot;&gt;Phủ định &lt;strong&gt;不&lt;/strong&gt; (&lt;em&gt;bù&lt;/em&gt;) và &lt;strong&gt;没&lt;/strong&gt; (&lt;em&gt;méi&lt;/em&gt;)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;不&lt;/code&gt; (&lt;em&gt;bù&lt;/em&gt;):&lt;/strong&gt; phủ định sự thật, ý muốn, thói quen, tính từ.
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;我不喝咖啡。&lt;/code&gt; &lt;em&gt;(Tôi không uống cà phê.)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;今天不冷。&lt;/code&gt; &lt;em&gt;(Hôm nay không lạnh.)&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;没&lt;/code&gt; / &lt;code&gt;没有&lt;/code&gt; (&lt;em&gt;méi / méiyǒu&lt;/em&gt;):&lt;/strong&gt; phủ định sở hữu (&lt;code&gt;有&lt;/code&gt;) hoặc việc &lt;strong&gt;chưa/đã không&lt;/strong&gt; xảy ra.
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;我没有钱。&lt;/code&gt; &lt;em&gt;(Tôi không có tiền.)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;我没去北京。&lt;/code&gt; &lt;em&gt;(Tôi chưa/đã không đi Bắc Kinh.)&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;cau-hoi-co-khong-voi-ma-ma&quot;&gt;Câu hỏi Có / Không với &lt;strong&gt;吗&lt;/strong&gt; (&lt;em&gt;ma&lt;/em&gt;)&lt;/h2&gt;
+&lt;p&gt;Chỉ cần gắn &lt;strong&gt;&lt;code&gt;吗&lt;/code&gt;&lt;/strong&gt; vào cuối bất kỳ câu trần thuật nào:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;你喜欢吃米饭。&lt;/code&gt; &lt;em&gt;(Bạn thích ăn cơm.)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;你喜欢吃米饭吗？&lt;/code&gt; &lt;em&gt;(Bạn thích ăn cơm không?)&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Từ để hỏi &amp; Lượng từ phổ biến nhất</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/ngu-phap/tu-de-hoi-va-luong-tu/"/>
+        <id>/ngu-phap/tu-de-hoi-va-luong-tu/</id>
+        
+        <content type="html" xml:base="/ngu-phap/tu-de-hoi-va-luong-tu/">&lt;h2 id=&quot;meo-khong-can-dao-ngu&quot;&gt;Mẹo không cần đảo ngữ!&lt;/h2&gt;
+&lt;p&gt;Trong tiếng Trung, &lt;strong&gt;đặt từ để hỏi ngay đúng vị trí của câu trả lời&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Câu trả lời: &lt;code&gt;他是 **我老师**。&lt;/code&gt; &lt;em&gt;(Anh ấy là giáo viên tôi.)&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Câu hỏi: &lt;code&gt;他是 **谁**？&lt;/code&gt; &lt;em&gt;(Anh ấy là ai?)&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Câu trả lời: &lt;code&gt;我喝 **茶**。&lt;/code&gt; &lt;em&gt;(Tôi uống trà.)&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Câu hỏi: &lt;code&gt;你喝 **什么**？&lt;/code&gt; &lt;em&gt;(Bạn uống gì?)&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;4-luong-tu-ban-se-dung-hang-ngay&quot;&gt;4 Lượng từ bạn sẽ dùng hàng ngày&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th style=&quot;text-align: center&quot;&gt;Lượng từ&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Pinyin&lt;/th&gt;&lt;th&gt;Dùng cho&lt;/th&gt;&lt;th&gt;Ví dụ&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;个&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;gè&lt;/em&gt;&lt;/td&gt;&lt;td&gt;Người, đồ vật chung chung&lt;/td&gt;&lt;td&gt;&lt;code&gt;一个人&lt;/code&gt; (một người), &lt;code&gt;三个苹果&lt;/code&gt; (3 quả táo)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;口&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;kǒu&lt;/em&gt;&lt;/td&gt;&lt;td&gt;Thành viên trong gia đình&lt;/td&gt;&lt;td&gt;&lt;code&gt;我家有四口人。&lt;/code&gt; (Nhà tôi có 4 người.)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;杯&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;bēi&lt;/em&gt;&lt;/td&gt;&lt;td&gt;Đồ uống (cốc, ly)&lt;/td&gt;&lt;td&gt;&lt;code&gt;一杯茶&lt;/code&gt; (một ly trà), &lt;code&gt;两杯咖啡&lt;/code&gt; (2 ly cà phê)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;strong&gt;本&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;em&gt;běn&lt;/em&gt;&lt;/td&gt;&lt;td&gt;Sách, vở, từ điển&lt;/td&gt;&lt;td&gt;&lt;code&gt;一本书&lt;/code&gt; (một quyển sách)&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>4 Thanh điệu, Thanh nhẹ &amp; Quy tắc biến điệu</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/phat-am/thanh-dieu/"/>
+        <id>/phat-am/thanh-dieu/</id>
+        
+        <content type="html" xml:base="/phat-am/thanh-dieu/">&lt;h2 id=&quot;bang-so-sanh-4-thanh-dieu-thanh-nhe&quot;&gt;Bảng so sánh 4 thanh điệu + thanh nhẹ&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Thanh điệu&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Ký hiệu&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Cao độ&lt;/th&gt;&lt;th&gt;Mẹo cảm nhận cho người Việt&lt;/th&gt;&lt;th&gt;Ví dụ&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Thanh 1&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;¯&lt;/code&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;5 → 5&lt;/td&gt;&lt;td&gt;Đọc cao, đều, không gãy, không rơi&lt;/td&gt;&lt;td&gt;&lt;strong&gt;妈&lt;/strong&gt; &lt;em&gt;mā&lt;/em&gt; (mẹ)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Thanh 2&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;ˊ&lt;/code&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;3 → 5&lt;/td&gt;&lt;td&gt;Giống dấu &lt;strong&gt;sắc&lt;/strong&gt;, đi lên dứt khoát từ giữa lên cao&lt;/td&gt;&lt;td&gt;&lt;strong&gt;麻&lt;/strong&gt; &lt;em&gt;má&lt;/em&gt; (tê, cây gai)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Thanh 3&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;ˇ&lt;/code&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;2 → 1 → 4&lt;/td&gt;&lt;td&gt;Trầm xuống thấp như gần dấu &lt;strong&gt;hỏi/nặng&lt;/strong&gt;, rồi hơi hất lên&lt;/td&gt;&lt;td&gt;&lt;strong&gt;马&lt;/strong&gt; &lt;em&gt;mǎ&lt;/em&gt; (ngựa)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Thanh 4&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;ˋ&lt;/code&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;5 → 1&lt;/td&gt;&lt;td&gt;Rơi mạnh và nhanh từ đỉnh xuống đáy (dứt khoát)&lt;/td&gt;&lt;td&gt;&lt;strong&gt;骂&lt;/strong&gt; &lt;em&gt;mà&lt;/em&gt; (mắng)&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Thanh nhẹ&lt;/strong&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;(không)&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;Nhẹ&lt;/td&gt;&lt;td&gt;Thả lỏng, ngắn gọn, không nhấn trọng âm&lt;/td&gt;&lt;td&gt;&lt;strong&gt;吗&lt;/strong&gt; &lt;em&gt;ma&lt;/em&gt; (không?)&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2 id=&quot;3-quy-tac-bien-dieu-bat-buoc-phai-nho&quot;&gt;3 Quy tắc biến điệu bắt buộc phải nhớ&lt;/h2&gt;
+&lt;h3 id=&quot;1-bien-dieu-hai-thanh-3-3-3-2-3&quot;&gt;1. Biến điệu hai thanh 3 (3 + 3 → 2 + 3)&lt;/h3&gt;
+&lt;p&gt;Khi hai âm tiết thanh 3 đi liền nhau, chữ đầu đọc thành &lt;strong&gt;thanh 2&lt;/strong&gt; (chữ viết Pinyin giữ nguyên):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;你好&lt;/strong&gt; (&lt;em&gt;nǐ hǎo&lt;/em&gt;) → đọc là &lt;strong&gt;ní hǎo&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;很好&lt;/strong&gt; (&lt;em&gt;hěn hǎo&lt;/em&gt;) → đọc là &lt;strong&gt;hén hǎo&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;可以&lt;/strong&gt; (&lt;em&gt;kěyǐ&lt;/em&gt;) → đọc là &lt;strong&gt;kéyǐ&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;2-bien-dieu-cua-bu-bu&quot;&gt;2. Biến điệu của &lt;strong&gt;不&lt;/strong&gt; (&lt;em&gt;bù&lt;/em&gt;)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Trước thanh &lt;strong&gt;1, 2, 3&lt;/strong&gt;: giữ nguyên &lt;strong&gt;bù&lt;/strong&gt; — &lt;strong&gt;不吃&lt;/strong&gt; (&lt;em&gt;bù chī&lt;/em&gt;), &lt;strong&gt;不忙&lt;/strong&gt; (&lt;em&gt;bù máng&lt;/em&gt;), &lt;strong&gt;不好&lt;/strong&gt; (&lt;em&gt;bù hǎo&lt;/em&gt;).&lt;/li&gt;
+&lt;li&gt;Trước thanh &lt;strong&gt;4&lt;/strong&gt;: đổi thành &lt;strong&gt;bú&lt;/strong&gt; — &lt;strong&gt;不是&lt;/strong&gt; (&lt;em&gt;bú shì&lt;/em&gt;), &lt;strong&gt;不去&lt;/strong&gt; (&lt;em&gt;bú qù&lt;/em&gt;), &lt;strong&gt;不客气&lt;/strong&gt; (&lt;em&gt;bú kèqi&lt;/em&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;3-bien-dieu-cua-yi-yi&quot;&gt;3. Biến điệu của &lt;strong&gt;一&lt;/strong&gt; (&lt;em&gt;yī&lt;/em&gt;)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Đứng một mình hoặc chỉ số thứ tự: đọc là &lt;strong&gt;yī&lt;/strong&gt; — &lt;strong&gt;一、二、三&lt;/strong&gt; (&lt;em&gt;yī, èr, sān&lt;/em&gt;).&lt;/li&gt;
+&lt;li&gt;Trước thanh &lt;strong&gt;4&lt;/strong&gt;: đổi thành &lt;strong&gt;yí&lt;/strong&gt; — &lt;strong&gt;一个&lt;/strong&gt; (&lt;em&gt;yí gè&lt;/em&gt;), &lt;strong&gt;一定&lt;/strong&gt; (&lt;em&gt;yídìng&lt;/em&gt;).&lt;/li&gt;
+&lt;li&gt;Trước thanh &lt;strong&gt;1, 2, 3&lt;/strong&gt;: đổi thành &lt;strong&gt;yì&lt;/strong&gt; — &lt;strong&gt;一天&lt;/strong&gt; (&lt;em&gt;yì tiān&lt;/em&gt;), &lt;strong&gt;一年&lt;/strong&gt; (&lt;em&gt;yì nián&lt;/em&gt;), &lt;strong&gt;一起&lt;/strong&gt; (&lt;em&gt;yìqǐ&lt;/em&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bảng Thanh mẫu &amp; Vận mẫu Pinyin đầy đủ</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/phat-am/thanh-mau-van-mau/"/>
+        <id>/phat-am/thanh-mau-van-mau/</id>
+        
+        <content type="html" xml:base="/phat-am/thanh-mau-van-mau/">&lt;h2 id=&quot;1-bang-21-thanh-mau-phu-am-dau&quot;&gt;1. Bảng 21 Thanh mẫu (phụ âm đầu)&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Nhóm&lt;/th&gt;&lt;th&gt;Thanh mẫu&lt;/th&gt;&lt;th&gt;Mẹo khẩu hình / Gần giống tiếng Việt&lt;/th&gt;&lt;th style=&quot;text-align: center&quot;&gt;Bật hơi?&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Âm môi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;b&lt;/code&gt;, &lt;code&gt;p&lt;/code&gt;, &lt;code&gt;m&lt;/code&gt;, &lt;code&gt;f&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;b&lt;/code&gt; giống &lt;em&gt;p&lt;/em&gt; không bật; &lt;code&gt;p&lt;/code&gt; bật hơi mạnh; &lt;code&gt;m&lt;/code&gt;, &lt;code&gt;f&lt;/code&gt; giống &lt;em&gt;m&lt;/em&gt;, &lt;em&gt;ph&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;p&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Âm đầu lưỡi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;d&lt;/code&gt;, &lt;code&gt;t&lt;/code&gt;, &lt;code&gt;n&lt;/code&gt;, &lt;code&gt;l&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;d&lt;/code&gt; giống &lt;em&gt;t&lt;/em&gt; không bật; &lt;code&gt;t&lt;/code&gt; giống &lt;em&gt;th&lt;/em&gt; bật hơi; &lt;code&gt;n&lt;/code&gt;, &lt;code&gt;l&lt;/code&gt; giống &lt;em&gt;n&lt;/em&gt;, &lt;em&gt;l&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;t&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Âm cuống lưỡi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;g&lt;/code&gt;, &lt;code&gt;k&lt;/code&gt;, &lt;code&gt;h&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;g&lt;/code&gt; giống &lt;em&gt;c/k&lt;/em&gt; không bật; &lt;code&gt;k&lt;/code&gt; giống &lt;em&gt;kh&lt;/em&gt; bật mạnh; &lt;code&gt;h&lt;/code&gt; gần &lt;em&gt;h/kh&lt;/em&gt; nhẹ&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;k&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Âm mặt lưỡi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;j&lt;/code&gt;, &lt;code&gt;q&lt;/code&gt;, &lt;code&gt;x&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;j&lt;/code&gt; gần &lt;em&gt;ch&lt;/em&gt; nhẹ; &lt;code&gt;q&lt;/code&gt; bật hơi mạnh; &lt;code&gt;x&lt;/code&gt; gần &lt;em&gt;x&lt;/em&gt; cười (chỉ đi với &lt;code&gt;i&lt;/code&gt;, &lt;code&gt;ü&lt;/code&gt;)&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;q&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Âm răng (thẳng lưỡi)&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;z&lt;/code&gt;, &lt;code&gt;c&lt;/code&gt;, &lt;code&gt;s&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Đầu lưỡi chạm mặt sau răng cửa; &lt;code&gt;z&lt;/code&gt; gần &lt;em&gt;d/tr&lt;/em&gt; nhẹ; &lt;code&gt;c&lt;/code&gt; bật hơi; &lt;code&gt;s&lt;/code&gt; giống &lt;em&gt;x&lt;/em&gt;&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;c&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Âm uốn lưỡi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;zh&lt;/code&gt;, &lt;code&gt;ch&lt;/code&gt;, &lt;code&gt;sh&lt;/code&gt;, &lt;code&gt;r&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Uốn đầu lưỡi lên vòm cứng; &lt;code&gt;ch&lt;/code&gt; bật hơi; &lt;code&gt;sh&lt;/code&gt; gần &lt;em&gt;s&lt;/em&gt; nặng; &lt;code&gt;r&lt;/code&gt; cong lưỡi êm&lt;/td&gt;&lt;td style=&quot;text-align: center&quot;&gt;&lt;code&gt;ch&lt;/code&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Cặp bán nguyên âm hỗ trợ viết Pinyin:&lt;/strong&gt; &lt;code&gt;y&lt;/code&gt; (đọc gần &lt;em&gt;i/d&lt;/em&gt;) và &lt;code&gt;w&lt;/code&gt; (đọc gần &lt;em&gt;u&lt;/em&gt;).&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&quot;2-nhom-van-mau-van-cot-loi&quot;&gt;2. Nhóm Vận mẫu (vần) cốt lõi&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Nhóm&lt;/th&gt;&lt;th&gt;Vận mẫu&lt;/th&gt;&lt;th&gt;Lưu ý phát âm&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Vận mẫu đơn&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;a&lt;/code&gt;, &lt;code&gt;o&lt;/code&gt;, &lt;code&gt;e&lt;/code&gt;, &lt;code&gt;i&lt;/code&gt;, &lt;code&gt;u&lt;/code&gt;, &lt;code&gt;ü&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;e&lt;/code&gt; đọc gần &lt;em&gt;ưa/ơ&lt;/em&gt; (không phải ê); &lt;code&gt;ü&lt;/code&gt; tròn môi chặt như huýt sáo rồi phát âm &lt;em&gt;i&lt;/em&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Vận mẫu kép&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;ai&lt;/code&gt;, &lt;code&gt;ei&lt;/code&gt;, &lt;code&gt;ao&lt;/code&gt;, &lt;code&gt;ou&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Đọc lướt mượt từ nguyên âm đầu sang sau&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Nhóm &lt;code&gt;i&lt;/code&gt;&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;ia&lt;/code&gt;, &lt;code&gt;ie&lt;/code&gt;, &lt;code&gt;iao&lt;/code&gt;, &lt;code&gt;iu&lt;/code&gt;, &lt;code&gt;ian&lt;/code&gt;, &lt;code&gt;in&lt;/code&gt;, &lt;code&gt;iang&lt;/code&gt;, &lt;code&gt;ing&lt;/code&gt;, &lt;code&gt;iong&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;iu&lt;/code&gt; đọc là &lt;em&gt;i-ou&lt;/em&gt;; &lt;code&gt;ie&lt;/code&gt; gần &lt;em&gt;i-ê&lt;/em&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Nhóm &lt;code&gt;u&lt;/code&gt;&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;ua&lt;/code&gt;, &lt;code&gt;uo&lt;/code&gt;, &lt;code&gt;uai&lt;/code&gt;, &lt;code&gt;ui&lt;/code&gt;, &lt;code&gt;uan&lt;/code&gt;, &lt;code&gt;un&lt;/code&gt;, &lt;code&gt;uang&lt;/code&gt;, &lt;code&gt;ong&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;ui&lt;/code&gt; đọc là &lt;em&gt;u-ei&lt;/em&gt;; &lt;code&gt;un&lt;/code&gt; đọc là &lt;em&gt;u-ên&lt;/em&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Nhóm &lt;code&gt;ü&lt;/code&gt;&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;üe&lt;/code&gt;, &lt;code&gt;üan&lt;/code&gt;, &lt;code&gt;ün&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Sau &lt;code&gt;j&lt;/code&gt;, &lt;code&gt;q&lt;/code&gt;, &lt;code&gt;x&lt;/code&gt;, &lt;code&gt;y&lt;/code&gt; bỏ hai chấm nhưng vẫn giữ khẩu hình tròn môi&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Vận mẫu mũi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;an&lt;/code&gt;, &lt;code&gt;en&lt;/code&gt;, &lt;code&gt;ang&lt;/code&gt;, &lt;code&gt;eng&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;-n&lt;/code&gt; đặt đầu lưỡi lên lợi trên; &lt;code&gt;-ng&lt;/code&gt; mở họng, vang mũi sâu&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;strong&gt;Vận mẫu cong lưỡi&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;er&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Đọc âm &lt;em&gt;ơ&lt;/em&gt; rồi cong lưỡi nhẹ lên (&lt;code&gt;二 èr&lt;/code&gt;, &lt;code&gt;儿子 érzi&lt;/code&gt;)&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2 id=&quot;3-ba-cap-am-nguoi-viet-hay-nham-nhat&quot;&gt;3. Ba cặp âm người Việt hay nhầm nhất&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;b&lt;/code&gt; vs &lt;code&gt;p&lt;/code&gt; và &lt;code&gt;d&lt;/code&gt; vs &lt;code&gt;t&lt;/code&gt;:&lt;/strong&gt; Tiếng Trung phân biệt &lt;strong&gt;bật hơi / không bật hơi&lt;/strong&gt; chứ không phải hữu thanh / vô thanh. Đặt lòng bàn tay trước miệng: đọc &lt;code&gt;bà&lt;/code&gt;, &lt;code&gt;dà&lt;/code&gt;, &lt;code&gt;gà&lt;/code&gt; gió nhẹ; đọc &lt;code&gt;pà&lt;/code&gt;, &lt;code&gt;tà&lt;/code&gt;, &lt;code&gt;kà&lt;/code&gt; phải thấy luồng gió rõ rệt!&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;j / q / x&lt;/code&gt; vs &lt;code&gt;zh / ch / sh&lt;/code&gt;:&lt;/strong&gt; &lt;code&gt;xi&lt;/code&gt; (tây - 西) kéo khóe miệng sang ngang như mỉm cười; &lt;code&gt;shi&lt;/code&gt; (mười - 十) cuộn đầu lưỡi lên cao.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;en&lt;/code&gt; vs &lt;code&gt;eng&lt;/code&gt; và &lt;code&gt;in&lt;/code&gt; vs &lt;code&gt;ing&lt;/code&gt;:&lt;/strong&gt; Đừng đọc giống nhau! Âm &lt;code&gt;-ng&lt;/code&gt; luôn vang sâu ở cuống họng và dài hơn một nhịp.&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Động từ thiết yếu HSK 1</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/tu-vung/dong-tu-thiet-yeu/"/>
+        <id>/tu-vung/dong-tu-thiet-yeu/</id>
+        
+        <content type="html" xml:base="/tu-vung/dong-tu-thiet-yeu/">&lt;h2 id=&quot;thuc-hanh-ghep-cau-ngay&quot;&gt;Thực hành ghép câu ngay&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;学中文&lt;/strong&gt; (&lt;em&gt;xué Zhōngwén&lt;/em&gt;): Học tiếng Trung&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;看书&lt;/strong&gt; (&lt;em&gt;kànshū&lt;/em&gt;): Đọc sách&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;回家&lt;/strong&gt; (&lt;em&gt;huíjiā&lt;/em&gt;): Về nhà&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;写汉字&lt;/strong&gt; (&lt;em&gt;xiě Hànzì&lt;/em&gt;): Viết chữ Hán&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Gia đình &amp; Đại từ xưng hô</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/tu-vung/gia-dinh-va-dai-tu/"/>
+        <id>/tu-vung/gia-dinh-va-dai-tu/</id>
+        
+        <content type="html" xml:base="/tu-vung/gia-dinh-va-dai-tu/">&lt;h2 id=&quot;meo-dung-so-huu-voi-de-de&quot;&gt;Mẹo dùng sở hữu với &lt;strong&gt;的&lt;/strong&gt; (&lt;em&gt;de&lt;/em&gt;)&lt;/h2&gt;
+&lt;p&gt;Trong tiếng Trung, khi nói về &lt;strong&gt;người thân thiết hoặc gia đình&lt;/strong&gt;, bạn có thể &lt;strong&gt;lược bỏ 的&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;我的爸爸&lt;/code&gt; → nói tự nhiên hơn: &lt;code&gt;我爸爸&lt;/code&gt; &lt;em&gt;(bố tôi)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;我的朋友&lt;/code&gt; → &lt;code&gt;我朋友&lt;/code&gt; &lt;em&gt;(bạn tôi)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Riêng đồ vật thì giữ nguyên &lt;code&gt;的&lt;/code&gt;: &lt;code&gt;我的书&lt;/code&gt; &lt;em&gt;(sách của tôi)&lt;/em&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Câu giao tiếp sinh tồn hàng ngày</title>
+        <published>2026-12-27T00:00:00+00:00</published>
+        <updated>2026-12-27T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/tu-vung/giao-tiep-hang-ngay/"/>
+        <id>/tu-vung/giao-tiep-hang-ngay/</id>
+        
+        <content type="html" xml:base="/tu-vung/giao-tiep-hang-ngay/">&lt;h2 id=&quot;khi-nghe-chua-kip-dung-ngai-noi-3-cau-nay&quot;&gt;Khi nghe chưa kịp, đừng ngại nói 3 câu này!&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;不好意思，我听不懂。&lt;/strong&gt; &lt;em&gt;(Bù hǎoyìsi, wǒ tīng bù dǒng.)&lt;/em&gt; — Ngại quá, tôi nghe không hiểu.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;请说慢一点。&lt;/strong&gt; &lt;em&gt;(Qǐng shuō màn yìdiǎn.)&lt;/em&gt; — Làm ơn nói chậm một chút.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;请再说一遍。&lt;/strong&gt; &lt;em&gt;(Qǐng zài shuō yí biàn.)&lt;/em&gt; — Xin hãy nói lại một lần nữa.&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="vi">
+        <title>Bài học tiếng Trung – 03/12/2026</title>
+        <published>2026-12-03T00:00:00+00:00</published>
+        <updated>2026-12-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="/hsk-1/bai-hoc-tieng-trung-03-12-2026/"/>
+        <id>/hsk-1/bai-hoc-tieng-trung-03-12-2026/</id>
+        
+        <content type="html" xml:base="/hsk-1/bai-hoc-tieng-trung-03-12-2026/">&lt;p&gt;Bài học 01&lt;/p&gt;
+&lt;p&gt;Sơ cấp&lt;/p&gt;
+&lt;p&gt;7–8 phút&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Chủ đề: Hỏi người khác có rảnh không và rủ đi uống trà.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Bài hôm nay tiếp tục ôn ba trợ từ bạn đã học: &lt;strong&gt;吗 (ma), 呢 (ne), 吧 (ba)&lt;/strong&gt;. Đồng thời bổ sung từ vựng giao tiếp mới.&lt;/p&gt;
+&lt;h2 id=&quot;1-tu-vung-hom-nay&quot;&gt;&lt;strong&gt;1. Từ vựng hôm nay&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Chữ Hán&lt;/th&gt;&lt;th&gt;Pinyin&lt;/th&gt;&lt;th&gt;Nghĩa&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;现在&lt;/td&gt;&lt;td&gt;xiànzài&lt;/td&gt;&lt;td&gt;Bây giờ&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;有空&lt;/td&gt;&lt;td&gt;yǒu kòng&lt;/td&gt;&lt;td&gt;Có thời gian rảnh&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;一起&lt;/td&gt;&lt;td&gt;yìqǐ&lt;/td&gt;&lt;td&gt;Cùng nhau&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;喝茶&lt;/td&gt;&lt;td&gt;hē chá&lt;/td&gt;&lt;td&gt;Uống trà&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;也&lt;/td&gt;&lt;td&gt;yě&lt;/td&gt;&lt;td&gt;Cũng&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;好啊&lt;/td&gt;&lt;td&gt;hǎo a&lt;/td&gt;&lt;td&gt;Được đấy&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Mẹo nhớ lâu&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://images.openai.com/static-rsc-4/3Br-AaccBhx94u0wjyLeXvR7JmZ1zvsHyv8dEzQPgk28JHE6lnAWMdXyxN-8f5_WhqmSxzfrJ_0Y0lllhWlm_Caj3FDNiuwozQURZ6WNP2eFfULuhnyxSyMM8AMq1O7UEGdgWuSLCOKbQuXp9c3UPM6Jk5Poazv36wtguI82Ko1Qy-874Dy1UvTYEEOzRCvr?purpose=inline&quot;&gt;Wall Clock Illustration&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;现在 – xiànzài&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Liên tưởng chiếc đồng hồ chỉ thời điểm hiện tại.&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://images.openai.com/static-rsc-4/WpUpFDqGdORY2Uui_kplicRXd_wBZf5i_pvmXc5dRjisDe6uypLXyMd5beZB2I6WwhqbkuOSVVZk6BoDU9BdAAGd5DUoVc20XpPqkrwu6wsHNViP39AVrJoX3S1dpS7w3Uh8YquPEgonYrOsiATLcS2bgbTrGudBHFKxQ8Q6LEo?purpose=inline&quot;&gt;Unsupported client – Canva&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;有空 – yǒu kòng&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;有 = có; 空 = khoảng trống. Liên tưởng lịch có một khoảng thời gian trống.&lt;/p&gt;
+&lt;p&gt;&lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://images.openai.com/static-rsc-4/kCkSgH1wZrxZhcpjxP-A1VAJxXfWXmawhifoSvIDHc913sXt2xegc5uq6IXT6uyw8JCIg4r4u9Mdh0p41ExZJr6DjllguRmZSq4M4L67CJsQ4yPc4y1r_I2SNARZFTSWKbxklyA5wGe10fuFGmdqXSyeC5kIeQLLkkFnBYzlvK8?purpose=inline&quot;&gt;Man and woman walking Images - Free Download on Magnific (formerly Freepik)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;一起 – yìqǐ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Hình dung hai người cùng đi một hướng.&lt;/p&gt;
+&lt;p&gt;Đây là các mẹo liên tưởng để ghi nhớ, không phải giải thích nguồn gốc lịch sử của chữ Hán.&lt;/p&gt;
+&lt;h2 id=&quot;2-phat-am&quot;&gt;&lt;strong&gt;2. Phát âm&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Chú ý bốn điểm:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;xiànzài:&lt;/strong&gt; hai thanh 4, đọc xuống dứt khoát.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;yǒu kòng:&lt;/strong&gt; chú ý phân biệt thanh 3 và thanh 4.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;yìqǐ:&lt;/strong&gt; 一 đọc thanh 4 trong cụm này.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;hē chá:&lt;/strong&gt; 喝 thanh 1, 茶 thanh 2.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Hãy đọc mỗi từ ba lần, sau đó ghép thành câu hoàn chỉnh.&lt;/p&gt;
+&lt;h2 id=&quot;3-on-ba-tro-tu-ma-ni-ba&quot;&gt;&lt;strong&gt;3. Ôn ba trợ từ 吗、呢、吧&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Trợ từ&lt;/th&gt;&lt;th&gt;Ý nghĩa / chức năng&lt;/th&gt;&lt;th&gt;Cách nhớ&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;吗 ma&lt;/td&gt;&lt;td&gt;Hỏi có hoặc không&lt;/td&gt;&lt;td&gt;Hỏi&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;呢 ne&lt;/td&gt;&lt;td&gt;Còn ... thì sao?&lt;/td&gt;&lt;td&gt;Hỏi lại&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;吧 ba&lt;/td&gt;&lt;td&gt;Đề nghị, gợi ý&lt;/td&gt;&lt;td&gt;Rủ rê&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2 id=&quot;4-hoi-thoai-thuc-te&quot;&gt;&lt;strong&gt;4. Hội thoại thực tế&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;A&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;你现在有空吗？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Nǐ xiànzài yǒu kòng ma?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Bây giờ bạn có rảnh không?&lt;/p&gt;
+&lt;p&gt;B&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;有啊。我也有空。你呢？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Yǒu a. Wǒ yě yǒu kòng. Nǐ ne?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Có chứ. Mình cũng rảnh. Còn bạn?&lt;/p&gt;
+&lt;p&gt;A&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我也有空。我们一起喝茶吧！&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Wǒ yě yǒu kòng. Wǒmen yìqǐ hē chá ba!&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Mình cũng rảnh. Chúng ta cùng uống trà nhé!&lt;/p&gt;
+&lt;p&gt;B&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;好啊！&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Hǎo a!&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Được đấy!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Phân tích để nhớ:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;你有空吗？ → Hỏi có rảnh không.&lt;/li&gt;
+&lt;li&gt;你呢？ → Còn bạn thì sao?&lt;/li&gt;
+&lt;li&gt;一起喝茶吧！ → Cùng uống trà nhé!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;5-bai-tap-thuc-hanh&quot;&gt;&lt;strong&gt;5. Bài tập thực hành&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;A. Điền trợ từ thích hợp&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Câu 1.&lt;/strong&gt; 你现在有空___？&lt;/p&gt;
+&lt;p&gt;吗&lt;/p&gt;
+&lt;p&gt;呢&lt;/p&gt;
+&lt;p&gt;吧&lt;/p&gt;
+&lt;p&gt;Chính xác!Câu hỏi có/không.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Câu 2.&lt;/strong&gt; 我有空。你___？&lt;/p&gt;
+&lt;p&gt;吗&lt;/p&gt;
+&lt;p&gt;呢&lt;/p&gt;
+&lt;p&gt;吧&lt;/p&gt;
+&lt;p&gt;Chính xác!Hỏi lại người đối thoại.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Câu 3.&lt;/strong&gt; 我们一起喝茶___！&lt;/p&gt;
+&lt;p&gt;吗&lt;/p&gt;
+&lt;p&gt;呢&lt;/p&gt;
+&lt;p&gt;吧&lt;/p&gt;
+&lt;p&gt;Chính xác!Đưa ra lời đề nghị.&lt;/p&gt;
+&lt;p&gt;Kiểm tra đáp án&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kết quả: 3/3 câu đúng&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;B. Dịch sang tiếng Trung&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Bây giờ bạn có rảnh không?&lt;/li&gt;
+&lt;li&gt;Mình cũng rảnh. Chúng ta cùng uống trà nhé!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Đáp án: 1. 你现在有空吗？ 2. 我也有空。我们一起喝茶吧！&lt;/p&gt;
+&lt;h2 id=&quot;6-lich-on-tap-de-nho-lau&quot;&gt;&lt;strong&gt;6. Lịch ôn tập để nhớ lâu&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Thời điểm&lt;/th&gt;&lt;th&gt;Nội dung&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Hôm nay&lt;/td&gt;&lt;td&gt;Đọc hội thoại 3 lần&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Ngày mai&lt;/td&gt;&lt;td&gt;Nhớ lại 吗、呢、吧&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Sau 3 ngày&lt;/td&gt;&lt;td&gt;Đặt câu với 有空、一起&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Sau 7 ngày&lt;/td&gt;&lt;td&gt;Tự nói lại hội thoại không nhìn pinyin&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Nguyên tắc cho các bài tiếp theo:&lt;/strong&gt; tiếp tục ôn từ cũ theo khoảng cách thời gian, chỉ tăng độ khó khi có câu trả lời hoặc bài thực hành chứng minh bạn đã nắm được kiến thức. Các bài học mới sẽ được lưu thành từng tệp Markdown riêng để thuận tiện xây dựng kho nội dung blog.&lt;/p&gt;
+</content>
+        
+    </entry>
+</feed>
