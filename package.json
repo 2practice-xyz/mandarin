@@ -1,0 +1,13 @@
+{
+  "name": "han-ngu-amp",
+  "private": true,
+  "description": "Cong cu kiem tra chuan Google AMP cuc bo cho website Tu Hoc Tieng Trung (Zola)",
+  "scripts": {
+    "build": "zola build",
+    "serve": "zola serve",
+    "validate:amp": "node scripts/validate-amp.mjs"
+  },
+  "devDependencies": {
+    "amphtml-validator": "^1.0.38"
+  }
+}

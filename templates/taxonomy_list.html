@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Phân loại: {{ taxonomy.name }} — {{ config.title }}{% endblock title %}
+
+{% block content %}
+<div class="container">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="{{ get_url(path='/') }}">Trang chủ</a>
+    <span>/</span>
+    <span>{{ taxonomy.name }}</span>
+  </nav>
+
+  <header class="page-header">
+    <h1 class="page-title">Danh mục {{ taxonomy.name }}</h1>
+    <p class="page-desc">Chọn nhãn để lọc nhanh bài học phù hợp trình độ và chủ đề.</p>
+  </header>
+
+  <div class="grid-3">
+    {% for term in terms %}
+      <a class="lesson-card" href="{{ term.permalink }}">
+        <h2 class="lesson-card-title">{{ term.name }}</h2>
+        <p class="lesson-card-desc">{{ term.pages | length }} bài học</p>
+      </a>
+    {% endfor %}
+  </div>
+</div>
+{% endblock content %}

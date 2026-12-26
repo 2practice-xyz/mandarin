@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Không tìm thấy trang (404) — {{ config.title }}{% endblock title %}
+
+{% block content %}
+<div class="container-narrow text-center not-found-box">
+  <div class="tianzige tianzige-lg">找</div>
+  <h1 class="page-title">Không tìm thấy trang này (404)</h1>
+  <p class="page-desc mb-3">Đường dẫn bạn truy cập có thể đã được đổi tên hoặc không còn tồn tại.</p>
+  <div class="btn-row btn-row-center">
+    <a class="btn btn-primary" href="{{ get_url(path='/') }}">Về trang chủ</a>
+    <a class="btn btn-secondary" href="{{ get_url(path='hsk-1') }}">Xem lộ trình HSK 1</a>
+  </div>
+</div>
+{% endblock content %}

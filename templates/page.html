@@ -1,0 +1,256 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — {{ config.title }}{% endblock title %}
+{% block description %}{{ page.description | default(value=config.description) }}{% endblock description %}
+{% block og_type %}article{% endblock og_type %}
+{% block og_title %}{{ page.title }} — {{ config.title }}{% endblock og_title %}
+{% block og_description %}{{ page.description | default(value=config.description) }}{% endblock og_description %}
+
+{% block amp_scripts %}
+  {% set needs_bind = page.extra.flashcards or page.extra.dialogue or page.extra.vocab or page.extra.quiz %}
+  {% if needs_bind %}
+    <script async custom-element="amp-bind" src="https://cdn.ampproject.org/v0/amp-bind-0.1.js"></script>
+  {% endif %}
+  {% if page.extra.accordion %}
+    <script async custom-element="amp-accordion" src="https://cdn.ampproject.org/v0/amp-accordion-0.1.js"></script>
+  {% endif %}
+{% endblock amp_scripts %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | json_encode() | safe }},
+  "description": {{ page.description | default(value=config.description) | json_encode() | safe }},
+  "inLanguage": "vi",
+  "author": {
+    "@type": "Organization",
+    "name": {{ config.extra.author | json_encode() | safe }}
+  },
+  "mainEntityOfPage": {{ page.permalink | json_encode() | safe }}
+}
+</script>
+{% endblock json_ld %}
+
+{% block content %}
+<div class="container-narrow">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="{{ get_url(path='/') }}">Trang chủ</a>
+    {% if page.ancestors | length > 1 %}
+      {% set parent_sec = get_section(path=page.ancestors | last) %}
+      <span>/</span>
+      <a href="{{ parent_sec.permalink }}">{{ parent_sec.title }}</a>
+    {% endif %}
+    <span>/</span>
+    <span>{{ page.title }}</span>
+  </nav>
+
+  <header class="page-header">
+    <div class="lesson-meta">
+      {% if page.extra.lesson_no %}<span class="badge badge-accent">{{ page.extra.lesson_no }}</span>{% endif %}
+      {% if page.extra.level %}<span class="badge badge-jade">{{ page.extra.level }}</span>{% endif %}
+      {% if page.extra.duration %}<span>⏱ {{ page.extra.duration }}</span>{% endif %}
+      {% if page.extra.vocab_count %}<span>· {{ page.extra.vocab_count }} từ mới</span>{% endif %}
+    </div>
+    <h1 class="page-title">{{ page.title }}</h1>
+    {% if page.description %}<p class="page-desc">{{ page.description }}</p>{% endif %}
+    {% if page.taxonomies.cap_do %}
+      <div class="chip-row mt-2 mb-0">
+        {% for term in page.taxonomies.cap_do %}
+          <a class="badge badge-soft" href="{{ get_taxonomy_url(kind='cap_do', name=term) }}">#{{ term }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </header>
+
+  {% if page.extra.flashcards %}
+    {% set first_fc = page.extra.flashcards[0] %}
+    <amp-state id="fc">
+      <script type="application/json">
+      {
+        "idx": 0,
+        "flipped": false,
+        "total": {{ page.extra.flashcards | length }},
+        "cards": {{ page.extra.flashcards | json_encode() | safe }}
+      }
+      </script>
+    </amp-state>
+    <section class="lesson-section" aria-labelledby="sec-flashcards">
+      <h2 id="sec-flashcards" class="lesson-section-title"><span class="section-tag">卡</span> Flashcard luyện nhớ nhanh</h2>
+      <div class="flashcard-wrap">
+        <div class="flashcard-top">
+          <span>Chạm thẻ để lật mặt</span>
+          <span [text]="(fc.idx + 1) + ' / ' + fc.total">1 / {{ page.extra.flashcards | length }}</span>
+        </div>
+        <button type="button" class="flashcard-btn" on="tap:AMP.setState({fc: {flipped: !fc.flipped}})" aria-label="Lật thẻ flashcard">
+          <span class="fc-hanzi" [text]="fc.cards[fc.idx].hanzi">{{ first_fc.hanzi }}</span>
+          <span class="fc-pinyin" [hidden]="!fc.flipped" hidden [text]="fc.cards[fc.idx].pinyin">{{ first_fc.pinyin }}</span>
+          <span class="hanviet" [hidden]="!fc.flipped" hidden [text]="fc.cards[fc.idx].hanviet">{{ first_fc.hanviet }}</span>
+          <span class="fc-meaning" [hidden]="!fc.flipped" hidden [text]="fc.cards[fc.idx].meaning">{{ first_fc.meaning }}</span>
+          <span class="fc-example" [hidden]="!fc.flipped" hidden [text]="fc.cards[fc.idx].example">{{ first_fc.example }}</span>
+          <span class="fc-hint" [hidden]="fc.flipped">Chạm để hiện Pinyin, Hán-Việt &amp; nghĩa</span>
+        </button>
+        <div class="fc-controls">
+          <button type="button" class="fc-ctrl" on="tap:AMP.setState({fc: {idx: (fc.idx + fc.total - 1) % fc.total, flipped: false}})">← Trước</button>
+          <button type="button" class="fc-ctrl fc-ctrl-main" on="tap:AMP.setState({fc: {flipped: !fc.flipped}})" [text]="fc.flipped ? 'Ẩn mặt sau' : 'Lật thẻ'">Lật thẻ</button>
+          <button type="button" class="fc-ctrl" on="tap:AMP.setState({fc: {idx: (fc.idx + 1) % fc.total, flipped: false}})">Tiếp →</button>
+        </div>
+      </div>
+    </section>
+  {% endif %}
+
+  {% if page.extra.dialogue %}
+    <amp-state id="dlg">
+      <script type="application/json">{"py": true, "vi": true}</script>
+    </amp-state>
+    <section class="lesson-section" aria-labelledby="sec-dialogue">
+      <h2 id="sec-dialogue" class="lesson-section-title"><span class="section-tag">话</span> Hội thoại mẫu</h2>
+      <div class="chip-row">
+        <button type="button" class="chip chip-active" [class]="dlg.py ? 'chip chip-active' : 'chip'" on="tap:AMP.setState({dlg: {py: !dlg.py}})" [text]="dlg.py ? 'Pinyin: Đang hiện' : 'Pinyin: Đang ẩn'">Pinyin: Đang hiện</button>
+        <button type="button" class="chip chip-active" [class]="dlg.vi ? 'chip chip-active' : 'chip'" on="tap:AMP.setState({dlg: {vi: !dlg.vi}})" [text]="dlg.vi ? 'Nghĩa Việt: Đang hiện' : 'Nghĩa Việt: Đang ẩn'">Nghĩa Việt: Đang hiện</button>
+      </div>
+      <div class="dialogue-list">
+        {% for line in page.extra.dialogue %}
+          <div class="dlg-row{% if line.role == 'b' %} speaker-b{% endif %}">
+            <div class="dlg-avatar">{{ line.short | default(value=line.speaker | truncate(length=1, end="")) }}</div>
+            <div class="dlg-body">
+              <div class="dlg-speaker">{{ line.speaker }}</div>
+              <div class="dlg-zh">{{ line.zh }}</div>
+              <div class="dlg-py" [hidden]="!dlg.py">{{ line.py }}</div>
+              <div class="dlg-vi" [hidden]="!dlg.vi">{{ line.vi }}</div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  {% if page.extra.vocab %}
+    <amp-state id="vcb">
+      <script type="application/json">{"showVi": true}</script>
+    </amp-state>
+    <section class="lesson-section" aria-labelledby="sec-vocab">
+      <h2 id="sec-vocab" class="lesson-section-title"><span class="section-tag">词</span> Từ vựng trọng tâm</h2>
+      <div class="chip-row">
+        <button type="button" class="chip chip-active" [class]="vcb.showVi ? 'chip chip-active' : 'chip'" on="tap:AMP.setState({vcb: {showVi: !vcb.showVi}})" [text]="vcb.showVi ? 'Ẩn nghĩa để tự kiểm tra' : 'Hiện lại nghĩa tiếng Việt'">Ẩn nghĩa để tự kiểm tra</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Chữ Hán</th>
+              <th>Pinyin</th>
+              <th>Hán-Việt</th>
+              <th>Nghĩa tiếng Việt</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for item in page.extra.vocab %}
+              <tr>
+                <td class="vocab-zh">{{ item.zh }}</td>
+                <td class="vocab-py">{{ item.py }}</td>
+                <td>{% if item.hv %}<span class="hanviet">{{ item.hv }}</span>{% else %}—{% endif %}</td>
+                <td><span [hidden]="!vcb.showVi">{{ item.vi }}</span><span [hidden]="vcb.showVi" hidden>••••••</span></td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  {% endif %}
+
+  {% if page.extra.hanzi_focus %}
+    <section class="lesson-section" aria-labelledby="sec-hanzi">
+      <h2 id="sec-hanzi" class="lesson-section-title"><span class="section-tag">字</span> Ô tập viết chữ Hán (田字格)</h2>
+      <div class="hanzi-grid">
+        {% for h in page.extra.hanzi_focus %}
+          <div class="hanzi-card">
+            <div class="tianzige">{{ h.char }}</div>
+            <div class="hanzi-py">{{ h.py }}</div>
+            <div class="hanzi-meaning">{{ h.vi }}</div>
+            {% if h.hv %}<span class="hanviet">{{ h.hv }}</span>{% endif %}
+            {% if h.strokes %}<p class="hanzi-tip"><strong>{{ h.strokes }} nét</strong> · {{ h.tip }}</p>{% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  {% if page.content %}
+    <article class="lesson-section prose">
+      {{ page.content | safe }}
+    </article>
+  {% endif %}
+
+  {% if page.extra.quiz %}
+    <amp-state id="qz">
+      <script type="application/json">
+      {
+        {% for q in page.extra.quiz %}
+        "q{{ loop.index0 }}": -1{% if not loop.last %},{% endif %}
+        {% endfor %}
+      }
+      </script>
+    </amp-state>
+    <section class="lesson-section" aria-labelledby="sec-quiz">
+      <h2 id="sec-quiz" class="lesson-section-title"><span class="section-tag">练</span> Kiểm tra nhanh</h2>
+      {% for q in page.extra.quiz %}
+        {% set qi = loop.index0 %}
+        <div class="quiz-card">
+          <div class="quiz-q">{{ loop.index }}. {{ q.q }}</div>
+          <div class="quiz-opts">
+            {% for opt in q.options %}
+              {% set oi = loop.index0 %}
+              <button type="button"
+                class="quiz-opt"
+                [class]="qz.q{{ qi }} == {{ oi }} ? ({% if oi == q.answer %}'quiz-opt is-right'{% else %}'quiz-opt is-wrong'{% endif %}) : 'quiz-opt'"
+                on="tap:AMP.setState({qz: {q{{ qi }}: {{ oi }}}})">{{ opt }}</button>
+            {% endfor %}
+          </div>
+          <div class="quiz-feedback ok" hidden [hidden]="qz.q{{ qi }} != {{ q.answer }}">
+            ✓ Chính xác! {{ q.explain }}
+          </div>
+          <div class="quiz-feedback err" hidden [hidden]="qz.q{{ qi }} == -1 || qz.q{{ qi }} == {{ q.answer }}">
+            ✗ Chưa đúng, thử chọn đáp án khác nhé.
+          </div>
+        </div>
+      {% endfor %}
+      <button type="button" class="btn btn-secondary btn-sm" on="tap:AMP.setState({qz: { {% for q in page.extra.quiz %}q{{ loop.index0 }}: -1{% if not loop.last %}, {% endif %}{% endfor %} }})">Làm lại bài kiểm tra</button>
+    </section>
+  {% endif %}
+
+  {% if page.extra.accordion %}
+    <section class="lesson-section" aria-labelledby="sec-notes">
+      <h2 id="sec-notes" class="lesson-section-title"><span class="section-tag">注</span> Ghi chú &amp; Mẹo học nhanh</h2>
+      <amp-accordion class="amp-acc" animate>
+        {% for acc in page.extra.accordion %}
+          <section>
+            <h3>{{ acc.title }}</h3>
+            <div class="acc-body">{{ acc.body }}</div>
+          </section>
+        {% endfor %}
+      </amp-accordion>
+    </section>
+  {% endif %}
+
+  {% if page.lower or page.higher %}
+    <nav class="pager" aria-label="Điều hướng bài học">
+      {% if page.lower %}
+        <a href="{{ page.lower.permalink }}">
+          <span class="pager-label">← Bài trước</span>
+          <span class="pager-title">{{ page.lower.title }}</span>
+        </a>
+      {% else %}
+        <div></div>
+      {% endif %}
+      {% if page.higher %}
+        <a href="{{ page.higher.permalink }}">
+          <span class="pager-label">Bài tiếp theo →</span>
+          <span class="pager-title">{{ page.higher.title }}</span>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
+</div>
+{% endblock content %}

@@ -1,0 +1,236 @@
+{% extends "base.html" %}
+
+{% block amp_scripts %}
+  <script async custom-element="amp-bind" src="https://cdn.ampproject.org/v0/amp-bind-0.1.js"></script>
+{% endblock amp_scripts %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ config.title | json_encode() | safe }},
+  "description": {{ config.description | json_encode() | safe }},
+  "url": {{ config.base_url | json_encode() | safe }},
+  "inLanguage": "vi"
+}
+</script>
+{% endblock json_ld %}
+
+{% block content %}
+<amp-state id="daily">
+  <script type="application/json">
+  {
+    "idx": 0,
+    "flipped": false,
+    "total": 6,
+    "cards": [
+      {
+        "hanzi": "你好",
+        "pinyin": "nǐ hǎo",
+        "hanviet": "NHĨ HẢO",
+        "meaning": "Xin chào",
+        "example": "你好！很高兴认识你。 (Xin chào! Rất vui được quen bạn.)"
+      },
+      {
+        "hanzi": "谢谢",
+        "pinyin": "xièxie",
+        "hanviet": "TẠ TẠ",
+        "meaning": "Cảm ơn",
+        "example": "谢谢你的帮助！ (Cảm ơn sự giúp đỡ của bạn!)"
+      },
+      {
+        "hanzi": "没关系",
+        "pinyin": "méi guānxi",
+        "hanviet": "MỘT QUAN HỆ",
+        "meaning": "Không sao đâu",
+        "example": "对不起！— 没关系。 (Xin lỗi! — Không sao đâu.)"
+      },
+      {
+        "hanzi": "再见",
+        "pinyin": "zàijiàn",
+        "hanviet": "TÁI KIẾN",
+        "meaning": "Tạm biệt / Hẹn gặp lại",
+        "example": "明天见，再见！ (Hẹn mai gặp, tạm biệt!)"
+      },
+      {
+        "hanzi": "多少钱",
+        "pinyin": "duōshao qián",
+        "hanviet": "ĐA THIỂU TIỀN",
+        "meaning": "Bao nhiêu tiền?",
+        "example": "这个多少钱？ (Cái này bao nhiêu tiền?)"
+      },
+      {
+        "hanzi": "加油",
+        "pinyin": "jiāyóu",
+        "hanviet": "GIA DU",
+        "meaning": "Cố lên!",
+        "example": "学中文，加油！ (Học tiếng Trung, cố lên!)"
+      }
+    ]
+  }
+  </script>
+</amp-state>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-eyebrow">⚡ Tải siêu tốc · Chuẩn 100% Google AMP</span>
+        <h1 class="hero-title">Tự học tiếng phổ thông <span class="zh-hero">中文</span> dễ dàng mỗi ngày</h1>
+        <p class="hero-desc">
+          Lộ trình tiếng Trung (Mandarin) thiết kế riêng cho người Việt: giải thích rõ <strong>Pinyin</strong>, <strong>âm Hán-Việt</strong>, <strong>4 thanh điệu</strong> và flashcard tương tác mượt mà ngay trên điện thoại.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="{{ get_url(path='hsk-1/bai-01-chao-hoi') }}">Bắt đầu Bài 1 →</a>
+          <a class="btn btn-secondary" href="{{ get_url(path='phat-am/thanh-dieu') }}">Học 4 thanh điệu</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <span class="stat-num">15 phút</span>
+            <span class="stat-label">Mỗi bài học gọn</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">Hán-Việt</span>
+            <span class="stat-label">Nhớ từ nhanh gấp 2</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">Miễn phí</span>
+            <span class="stat-label">Không cần tài khoản</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flashcard-wrap">
+        <div class="flashcard-top">
+          <span>Thẻ từ hôm nay</span>
+          <span [text]="(daily.idx + 1) + ' / ' + daily.total">1 / 6</span>
+        </div>
+        <button type="button" class="flashcard-btn" on="tap:AMP.setState({daily: {flipped: !daily.flipped}})" aria-label="Chạm để lật thẻ từ vựng">
+          <span class="fc-hanzi" [text]="daily.cards[daily.idx].hanzi">你好</span>
+          <span class="fc-pinyin" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].pinyin">nǐ hǎo</span>
+          <span class="hanviet" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].hanviet">NHĨ HẢO</span>
+          <span class="fc-meaning" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].meaning">Xin chào</span>
+          <span class="fc-example" [hidden]="!daily.flipped" hidden [text]="daily.cards[daily.idx].example">你好！很高兴认识你。 (Xin chào! Rất vui được quen bạn.)</span>
+          <span class="fc-hint" [hidden]="daily.flipped">Chạm vào thẻ để xem Pinyin &amp; nghĩa</span>
+        </button>
+        <div class="fc-controls">
+          <button type="button" class="fc-ctrl" on="tap:AMP.setState({daily: {idx: (daily.idx + daily.total - 1) % daily.total, flipped: false}})">← Trước</button>
+          <button type="button" class="fc-ctrl fc-ctrl-main" on="tap:AMP.setState({daily: {flipped: !daily.flipped}})" [text]="daily.flipped ? 'Ẩn đáp án' : 'Xem nghĩa'">Xem nghĩa</button>
+          <button type="button" class="fc-ctrl" on="tap:AMP.setState({daily: {idx: (daily.idx + 1) % daily.total, flipped: false}})">Tiếp →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="block-head">
+      <h2 class="block-title">Lộ trình tự học 4 bước</h2>
+      <a class="block-link" href="{{ get_url(path='gioi-thieu') }}">Xem phương pháp →</a>
+    </div>
+    <div class="grid-2">
+      <a class="track-card" href="{{ get_url(path='phat-am') }}">
+        <div class="track-hanzi">声</div>
+        <div class="track-body">
+          <span class="badge badge-accent">Bước 1 · Nền tảng</span>
+          <h3 class="track-title">Phát âm &amp; Pinyin chuẩn</h3>
+          <p class="track-desc">Nắm vững 4 thanh điệu, thanh nhẹ, quy tắc biến điệu và bảng thanh mẫu — vận mẫu dễ hiểu.</p>
+        </div>
+      </a>
+      <a class="track-card" href="{{ get_url(path='hsk-1') }}">
+        <div class="track-hanzi jade">课</div>
+        <div class="track-body">
+          <span class="badge badge-jade">Bước 2 · Cốt lõi</span>
+          <h3 class="track-title">Lộ trình HSK 1 bài bản</h3>
+          <p class="track-desc">5 bài học nhập môn có hội thoại, flashcard, ô chữ điền tự cách (田字格) và mini quiz.</p>
+        </div>
+      </a>
+      <a class="track-card" href="{{ get_url(path='tu-vung') }}">
+        <div class="track-hanzi indigo">词</div>
+        <div class="track-body">
+          <span class="badge badge-indigo">Bước 3 · Mở rộng</span>
+          <h3 class="track-title">Từ vựng theo chủ đề</h3>
+          <p class="track-desc">Học theo cụm từ kèm âm Hán-Việt để ghi nhớ tự nhiên và phản xạ nhanh khi giao tiếp.</p>
+        </div>
+      </a>
+      <a class="track-card" href="{{ get_url(path='hoi-thoai') }}">
+        <div class="track-hanzi plum">话</div>
+        <div class="track-body">
+          <span class="badge badge-plum">Bước 4 · Thực chiến</span>
+          <h3 class="track-title">Hội thoại thực tế hàng ngày</h3>
+          <p class="track-desc">Tình huống làm quen, gọi món, hỏi đường — có nút bật/tắt Pinyin và nghĩa tiếng Việt.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="block-head">
+      <h2 class="block-title">Bản đồ 4 thanh điệu tiếng Trung</h2>
+      <a class="block-link" href="{{ get_url(path='phat-am/thanh-dieu') }}">Học chi tiết →</a>
+    </div>
+    <div class="tone-card">
+      <svg width="100%" height="146" viewBox="0 0 600 150" role="img" aria-label="Biểu đồ cao độ 4 thanh điệu tiếng Trung: Thanh 1 ngang cao 5-5, Thanh 2 đi lên 3-5, Thanh 3 lượn 2-1-4, Thanh 4 đi xuống 5-1">
+        <rect x="0" y="0" width="600" height="150" rx="12" fill="#FAF7F2"/>
+        <line x1="28" y1="26" x2="572" y2="26" stroke="#E0D6C6" stroke-dasharray="4 4"/>
+        <line x1="28" y1="54" x2="572" y2="54" stroke="#E0D6C6" stroke-dasharray="4 4"/>
+        <line x1="28" y1="82" x2="572" y2="82" stroke="#E0D6C6" stroke-dasharray="4 4"/>
+        <line x1="28" y1="110" x2="572" y2="110" stroke="#E0D6C6" stroke-dasharray="4 4"/>
+        <line x1="28" y1="132" x2="572" y2="132" stroke="#E0D6C6" stroke-dasharray="4 4"/>
+        <text x="12" y="30" font-size="11" fill="#7A7164" font-family="sans-serif">5</text>
+        <text x="12" y="86" font-size="11" fill="#7A7164" font-family="sans-serif">3</text>
+        <text x="12" y="135" font-size="11" fill="#7A7164" font-family="sans-serif">1</text>
+
+        <line x1="48" y1="28" x2="148" y2="28" stroke="#B83B2E" stroke-width="5" stroke-linecap="round"/>
+        <text x="98" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#B83B2E" font-family="sans-serif">Thanh 1 (mā)</text>
+
+        <line x1="186" y1="82" x2="286" y2="28" stroke="#1F6E65" stroke-width="5" stroke-linecap="round"/>
+        <text x="236" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6E65" font-family="sans-serif">Thanh 2 (má)</text>
+
+        <path d="M324 104 Q370 138 424 54" fill="none" stroke="#2B5B84" stroke-width="5" stroke-linecap="round"/>
+        <text x="374" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#2B5B84" font-family="sans-serif">Thanh 3 (mǎ)</text>
+
+        <line x1="462" y1="28" x2="556" y2="130" stroke="#7A3E65" stroke-width="5" stroke-linecap="round"/>
+        <text x="509" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#7A3E65" font-family="sans-serif">Thanh 4 (mà)</text>
+      </svg>
+      <div class="tone-legend">
+        <div class="tone-item"><span class="tone-dot dot-t1"></span><span><strong>Thanh 1</strong> — 5→5 · 妈 (mẹ)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t2"></span><span><strong>Thanh 2</strong> — 3→5 · 麻 (cây gai)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t3"></span><span><strong>Thanh 3</strong> — 2→1→4 · 马 (ngựa)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t4"></span><span><strong>Thanh 4</strong> — 5→1 · 骂 (mắng)</span></div>
+        <div class="tone-item"><span class="tone-dot dot-t0"></span><span><strong>Thanh nhẹ</strong> — nhẹ, ngắn · 吗 (hả?)</span></div>
+        <div class="tone-item"><a href="{{ get_url(path='ngu-phap') }}"><strong>Ngữ pháp →</strong></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% set hsk_sec = get_section(path="hsk-1/_index.md") %}
+<section class="block">
+  <div class="container">
+    <div class="block-head">
+      <h2 class="block-title">Bài học HSK 1 nổi bật</h2>
+      <a class="block-link" href="{{ hsk_sec.permalink }}">Tất cả bài →</a>
+    </div>
+    <div class="grid-2">
+      {% for page in hsk_sec.pages %}
+        {% if loop.index <= 4 %}
+        <a class="lesson-card" href="{{ page.permalink }}">
+          <div class="lesson-meta">
+            {% if page.extra.lesson_no %}<span class="badge badge-accent">{{ page.extra.lesson_no }}</span>{% endif %}
+            {% if page.extra.duration %}<span>{{ page.extra.duration }}</span>{% endif %}
+            {% if page.extra.vocab_count %}<span>· {{ page.extra.vocab_count }} từ</span>{% endif %}
+          </div>
+          <h3 class="lesson-card-title">{{ page.title }}</h3>
+          <p class="lesson-card-desc">{{ page.description }}</p>
+        </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock content %}

@@ -1,0 +1,4 @@
+# Redirects dùng chung cho Netlify và Cloudflare Pages
+/bat-dau          /hsk-1/bai-01-chao-hoi/        301
+/pinyin           /phat-am/thanh-mau-van-mau/    301
+/thanh-dieu       /phat-am/thanh-dieu/           301

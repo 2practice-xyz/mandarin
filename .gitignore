@@ -1,0 +1,12 @@
+# Zola build output
+/public/
+
+# Node tooling (chỉ dùng kiểm tra AMP cục bộ)
+/node_modules/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

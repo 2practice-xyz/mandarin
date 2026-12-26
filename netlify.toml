@@ -1,0 +1,10 @@
+[build]
+  command = "zola build"
+  publish = "public"
+
+[build.environment]
+  ZOLA_VERSION = "0.23.6"
+
+# Ghi chú: nếu môi trường Netlify chưa cập nhật phiên bản Zola 0.23.6,
+# bạn có thể đổi ZOLA_VERSION sang phiên bản khả dụng (ví dụ "0.21.0" hoặc "0.22.1")
+# hoặc cấu hình trực tiếp trên Dashboard -> Site configuration -> Environment variables.

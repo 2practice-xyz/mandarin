@@ -1,0 +1,38 @@
+# Cấu hình chính cho website Tự Học Tiếng Trung (Zola + 100% Google AMP)
+# Đổi base_url thành domain thật của bạn trên Netlify hoặc Cloudflare Pages trước khi publish.
+base_url = "https://han-ngu-amp.pages.dev"
+title = "你好 Hán Ngữ"
+description = "Website tự học tiếng phổ thông (Chinese - Mandarin) dành cho người Việt: siêu tốc, tối ưu di động, chuẩn 100% Google AMP."
+default_language = "vi"
+
+# Không cần Sass và search index JS để giữ tốc độ tải siêu tốc & 100% AMP
+compile_sass = false
+build_search_index = false
+generate_sitemap = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+# Giữ minify_html = false để không làm thay đổi chuỗi amp-boilerplate bắt buộc và @media query của AMP.
+minify_html = false
+
+# Tối ưu đường dẫn sạch
+hard_link_static = false
+
+taxonomies = [
+  { name = "cap_do", feed = false },
+  { name = "chu_de", feed = false },
+]
+
+[markdown]
+smart_punctuation = false
+external_links_target_blank = true
+external_links_no_follow = true
+external_links_no_referrer = true
+
+[extra]
+brand_hanzi = "你好"
+brand_name = "Hán Ngữ"
+brand_tagline = "Tự học tiếng phổ thông chuẩn AMP"
+author = "Hán Ngữ Tự Học"
+locale = "vi_VN"
+theme_color = "#B83B2E"
+github_url = ""
