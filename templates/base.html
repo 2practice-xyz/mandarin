@@ -1,11 +1,13 @@
 <!doctype html>
 <html amp lang="vi">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
   <title>{% block title %}{{ config.title }} — {{ config.extra.brand_tagline }}{% endblock title %}</title>
   <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
-  <link rel="canonical" href="{% block canonical %}{{ current_url | default(value=config.base_url) | safe }}{% endblock canonical %}">
+  <link rel="canonical"
+    href="{% block canonical %}{{ current_url | default(value=config.base_url) | safe }}{% endblock canonical %}">
   <link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
   <link rel="manifest" href="{{ get_url(path='manifest.webmanifest') }}">
   <meta name="theme-color" content="{{ config.extra.theme_color }}">
@@ -13,16 +15,91 @@
   <meta property="og:locale" content="{{ config.extra.locale }}">
   <meta property="og:site_name" content="{{ config.title }}">
   <meta property="og:title" content="{% block og_title %}{{ config.title }}{% endblock og_title %}">
-  <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock og_description %}">
-  <meta property="og:url" content="{% block og_url %}{{ current_url | default(value=config.base_url) | safe }}{% endblock og_url %}">
+  <meta property="og:description"
+    content="{% block og_description %}{{ config.description }}{% endblock og_description %}">
+  <meta property="og:url"
+    content="{% block og_url %}{{ current_url | default(value=config.base_url) | safe }}{% endblock og_url %}">
   <meta name="twitter:card" content="summary">
   <script async src="https://cdn.ampproject.org/v0.js"></script>
   <script async custom-element="amp-sidebar" src="https://cdn.ampproject.org/v0/amp-sidebar-0.1.js"></script>
   {% block amp_scripts %}{% endblock amp_scripts %}
-  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
-  <style amp-custom>{{ load_data(path="templates/partials/styles.css") | safe }}</style>
+  <style amp-boilerplate>
+    body {
+      -webkit-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+      -moz-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+      -ms-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+      animation: -amp-start 8s steps(1, end) 0s 1 normal both
+    }
+
+    @-webkit-keyframes -amp-start {
+      from {
+        visibility: hidden
+      }
+
+      to {
+        visibility: visible
+      }
+    }
+
+    @-moz-keyframes -amp-start {
+      from {
+        visibility: hidden
+      }
+
+      to {
+        visibility: visible
+      }
+    }
+
+    @-ms-keyframes -amp-start {
+      from {
+        visibility: hidden
+      }
+
+      to {
+        visibility: visible
+      }
+    }
+
+    @-o-keyframes -amp-start {
+      from {
+        visibility: hidden
+      }
+
+      to {
+        visibility: visible
+      }
+    }
+
+    @keyframes -amp-start {
+      from {
+        visibility: hidden
+      }
+
+      to {
+        visibility: visible
+      }
+    }
+  </style><noscript>
+    <style amp-boilerplate>
+      body {
+        -webkit-animation: none;
+        -moz-animation: none;
+        -ms-animation: none;
+        animation: none
+      }
+    </style>
+  </noscript>
+  <style amp-custom>
+    {
+        {
+        load_data(path="templates/partials/styles.css") | safe
+      }
+    }
+  </style>
   {% block json_ld %}{% endblock json_ld %}
 </head>
+
 <body>
   <amp-sidebar id="mobile-nav" class="amp-drawer" layout="nodisplay" side="right">
     <div class="drawer-head">
@@ -42,7 +119,8 @@
       <a href="{{ get_url(path='gioi-thieu') }}"><span>Phương pháp tự học</span><span class="zh">方法</span></a>
     </nav>
     <div class="drawer-note">
-      <strong>Mẹo học di động:</strong> Thêm trang vào màn hình chính điện thoại để mở nhanh bài học mỗi ngày chỉ với 1 chạm.
+      <strong>Mẹo học di động:</strong> Thêm trang vào màn hình chính điện thoại để mở nhanh bài học mỗi ngày chỉ với 1
+      chạm.
     </div>
   </amp-sidebar>
 
@@ -54,15 +132,22 @@
         <span><span class="brand-text-zh">{{ config.extra.brand_hanzi }}</span>{{ config.extra.brand_name }}</span>
       </a>
       <nav class="desktop-nav" aria-label="Điều hướng chính">
-        <a href="{{ get_url(path='phat-am') }}"{% if cur_path is starting_with(pat="/phat-am") %} class="active"{% endif %}>Phát âm</a>
-        <a href="{{ get_url(path='hsk-1') }}"{% if cur_path is starting_with(pat="/hsk-1") %} class="active"{% endif %}>HSK 1</a>
-        <a href="{{ get_url(path='tu-vung') }}"{% if cur_path is starting_with(pat="/tu-vung") %} class="active"{% endif %}>Từ vựng</a>
-        <a href="{{ get_url(path='hoi-thoai') }}"{% if cur_path is starting_with(pat="/hoi-thoai") %} class="active"{% endif %}>Hội thoại</a>
-        <a href="{{ get_url(path='ngu-phap') }}"{% if cur_path is starting_with(pat="/ngu-phap") %} class="active"{% endif %}>Ngữ pháp</a>
-        <a href="{{ get_url(path='gioi-thieu') }}"{% if cur_path is starting_with(pat="/gioi-thieu") %} class="active"{% endif %}>Phương pháp</a>
+        <a href="{{ get_url(path='phat-am') }}" {% if cur_path is starting_with(pat="/phat-am" ) %} class="active" {%
+          endif %}>Phát âm</a>
+        <a href="{{ get_url(path='hsk-1') }}" {% if cur_path is starting_with(pat="/hsk-1" ) %} class="active" {% endif
+          %}>HSK 1</a>
+        <a href="{{ get_url(path='tu-vung') }}" {% if cur_path is starting_with(pat="/tu-vung" ) %} class="active" {%
+          endif %}>Từ vựng</a>
+        <a href="{{ get_url(path='hoi-thoai') }}" {% if cur_path is starting_with(pat="/hoi-thoai" ) %} class="active"
+          {% endif %}>Hội thoại</a>
+        <a href="{{ get_url(path='ngu-phap') }}" {% if cur_path is starting_with(pat="/ngu-phap" ) %} class="active" {%
+          endif %}>Ngữ pháp</a>
+        <a href="{{ get_url(path='gioi-thieu') }}" {% if cur_path is starting_with(pat="/gioi-thieu" ) %} class="active"
+          {% endif %}>Phương pháp</a>
       </nav>
       <button type="button" class="menu-btn" on="tap:mobile-nav.open" aria-label="Mở menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" aria-hidden="true">
           <line x1="4" y1="7" x2="20" y2="7"></line>
           <line x1="4" y1="12" x2="20" y2="12"></line>
           <line x1="4" y1="17" x2="20" y2="17"></line>
@@ -90,33 +175,57 @@
       <div class="footer-meta">
         <span>© 2026 {{ config.title }}</span>
         <span>·</span>
-        <span class="badge badge-jade">100% Google AMP</span>
         <span class="badge badge-soft">Xây dựng bằng Zola</span>
       </div>
     </div>
   </footer>
 
   <nav class="bottom-nav" aria-label="Thanh điều hướng nhanh">
-    <a href="{{ get_url(path='/') }}"{% if cur_path == "/" %} class="active"{% endif %}>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
+    <a href="{{ get_url(path='/') }}" {% if cur_path=="/" %} class="active" {% endif %}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5 12 3l9 7.5"></path>
+        <path d="M5 10v10h14V10"></path>
+      </svg>
       <span>Trang chủ</span>
     </a>
-    <a href="{{ get_url(path='phat-am') }}"{% if cur_path is starting_with(pat="/phat-am") %} class="active"{% endif %}>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"></path><path d="M19 11a7 7 0 0 1-14 0"></path><line x1="12" y1="18" x2="12" y2="21"></line></svg>
+    <a href="{{ get_url(path='phat-am') }}" {% if cur_path is starting_with(pat="/phat-am" ) %} class="active" {% endif
+      %}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"></path>
+        <path d="M19 11a7 7 0 0 1-14 0"></path>
+        <line x1="12" y1="18" x2="12" y2="21"></line>
+      </svg>
       <span>Phát âm</span>
     </a>
-    <a href="{{ get_url(path='hsk-1') }}"{% if cur_path is starting_with(pat="/hsk-1") %} class="active"{% endif %}>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+    <a href="{{ get_url(path='hsk-1') }}" {% if cur_path is starting_with(pat="/hsk-1" ) %} class="active" {% endif %}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+      </svg>
       <span>HSK 1</span>
     </a>
-    <a href="{{ get_url(path='tu-vung') }}"{% if cur_path is starting_with(pat="/tu-vung") %} class="active"{% endif %}>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><line x1="7" y1="9" x2="17" y2="9"></line><line x1="7" y1="13" x2="13" y2="13"></line></svg>
+    <a href="{{ get_url(path='tu-vung') }}" {% if cur_path is starting_with(pat="/tu-vung" ) %} class="active" {% endif
+      %}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+        <line x1="7" y1="9" x2="17" y2="9"></line>
+        <line x1="7" y1="13" x2="13" y2="13"></line>
+      </svg>
       <span>Từ vựng</span>
     </a>
-    <a href="{{ get_url(path='hoi-thoai') }}"{% if cur_path is starting_with(pat="/hoi-thoai") %} class="active"{% endif %}>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+    <a href="{{ get_url(path='hoi-thoai') }}" {% if cur_path is starting_with(pat="/hoi-thoai" ) %} class="active" {%
+      endif %}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
       <span>Hội thoại</span>
     </a>
   </nav>
 </body>
+
 </html>
