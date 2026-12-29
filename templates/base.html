@@ -15,7 +15,8 @@
   <meta property="og:title" content="{% block og_title %}{{ config.title }}{% endblock og_title %}">
   <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock og_description %}">
   <meta property="og:url" content="{% block og_url %}{{ current_url | default(value=config.base_url) | safe }}{% endblock og_url %}">
-  <meta name="twitter:card" content="summary">
+  {% block og_image %}{% endblock og_image %}
+  <meta name="twitter:card" content="{% block twitter_card %}summary{% endblock twitter_card %}">
   <script async src="https://cdn.ampproject.org/v0.js"></script>
   <script async custom-element="amp-sidebar" src="https://cdn.ampproject.org/v0/amp-sidebar-0.1.js"></script>
   {% block amp_scripts %}{% endblock amp_scripts %}

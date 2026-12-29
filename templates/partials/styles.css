@@ -1310,6 +1310,14 @@ tr:last-child td {
   margin: 14px 0;
 }
 
+.feature-image {
+  margin: 0 0 24px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+}
+
 /* Responsive breakpoint (tablet / desktop) */
 @media (min-width: 640px) {
   .grid-2 { grid-template-columns: repeat(2, 1fr); }
